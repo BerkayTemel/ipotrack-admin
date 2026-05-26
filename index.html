@@ -1,1010 +1,1624 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Ankara Yüzme Kursu | Morka Yüzme Kulübü – %100 Başarı Garantisi</title>
-<meta name="description" content="Ankara'nın %100 başarı garantili yüzme kursu. 3-70 yaş bireysel ve grup dersleri, su korkusu ve sosyal anksiyete programı. 8 haftada yüzmeyi öğren!"/>
-<meta name="keywords" content="ankara yüzme kursu, ankara yüzme okulu, çocuk yüzme kursu ankara, yetişkin yüzme kursu ankara, su korkusu tedavisi ankara, bireysel yüzme dersi ankara, yüzme dersleri ankara, grup yüzme kursu, cankurtaran eğitmeni ankara, dalgıç eğitmeni ankara, berkay hoca yüzme, sosyal anksiyete çocuk yüzme, morka yüzme kulübü, yüzme kursu çankaya, yüzme kursu keçiören"/>
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large"/>
-<meta name="author" content="Morka Yüzme Kulübü"/>
-<meta name="geo.region" content="TR-06"/>
-<meta name="geo.placename" content="Ankara"/>
-<link rel="canonical" href="https://morkayuzme.com/"/>
-<meta property="og:type" content="website"/>
-<meta property="og:url" content="https://morkayuzme.com/"/>
-<meta property="og:title" content="Ankara Yüzme Kursu | Morka Yüzme Kulübü – %100 Başarı"/>
-<meta property="og:description" content="Ankara'da 3-70 yaş bireysel ve grup yüzme dersleri. Su korkusu programı. %100 başarı garantisi."/>
-<meta property="og:locale" content="tr_TR"/>
-<meta name="twitter:card" content="summary_large_image"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Morka Yüzme Kulübü","alternateName":["Morka Yüzme","Ankara Yüzme Kursu","Morka Yüzme Kulübü Ankara"],"description":"Ankara'da 3-70 yaş bireysel ve grup yüzme dersleri. Su korkusu ve sosyal anksiyete programı. %100 başarı garantisi.","url":"https://morkayuzme.com","telephone":"+905535432162","email":"morkayuzme@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Aziziye, Pak Sk. No:06690","addressLocality":"Çankaya","addressRegion":"Ankara","postalCode":"06450","addressCountry":"TR"},"geo":{"@type":"GeoCoordinates","latitude":"39.9134","longitude":"32.8597"},"openingHours":"Mo-Su 09:00-22:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","bestRating":"5","reviewCount":"124"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ankara'da en iyi yüzme kursu hangisi?","acceptedAnswer":{"@type":"Answer","text":"Morka Yüzme Kulübü, Ankara'nın %100 başarı garantili yüzme okuludur. Berkay Hoca liderliğinde deneyimli eğitmenler ile 3-70 yaş arası herkese özel program sunulmaktadır."}},{"@type":"Question","name":"Su korkusu olan biri yüzme öğrenebilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Berkay Hoca'nın özel su korkusu programına katılan 200+ öğrencinin tamamı başarıyla korkusunu yenmiştir. Başarı oranımız %100'dür."}},{"@type":"Question","name":"Sosyal anksiyetesi olan çocuklar için yüzme kursu uygun mu?","acceptedAnswer":{"@type":"Answer","text":"Evet. Morka'nın küçük grup ortamı ve uzman eğitmenleri sosyal anksiyetesi olan çocuklar için idealdir. Pek çok ailemiz çocuklarının hem yüzme öğrendiğini hem de sosyal gelişim sağladığını paylaşmıştır."}},{"@type":"Question","name":"Ankara'da yüzme kursu ücreti ne kadar?","acceptedAnswer":{"@type":"Answer","text":"Ücretler programa göre değişmektedir. Deneme dersi talebinde bulunabilirsiniz. Güncel bilgi için 0553 543 21 62 numaralı telefondan veya morkayuzme@gmail.com adresinden iletişime geçin."}}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPOTrack Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --ink:#080d14;--ink2:#0f1923;--slate:#1c2b3a;
-  --sky:#0ea5e9;--cyan:#22d3ee;--ice:#a5f3fc;
-  --white:#ffffff;--off:#f3f7fb;--muted:#627080;
-  --gold:#fbbf24;--green:#10b981;--coral:#f43f5e;
-  --purple:#8b5cf6;
-}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
-body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--off);color:var(--ink);overflow-x:hidden}
-img{display:block;max-width:100%}
-a{text-decoration:none;color:inherit}
+  :root {
+    --bg: #0A0E1A;
+    --bg2: #0F1525;
+    --bg3: #161D30;
+    --bg4: #1C253A;
+    --accent: #00D4AA;
+    --accent-dim: rgba(0,212,170,0.1);
+    --accent-dim2: rgba(0,212,170,0.2);
+    --blue: #0066FF;
+    --green: #00C87A;
+    --green-dim: rgba(0,200,122,0.12);
+    --red: #FF4757;
+    --red-dim: rgba(255,71,87,0.12);
+    --yellow: #FFB347;
+    --yellow-dim: rgba(255,179,71,0.12);
+    --text: #E8EDF5;
+    --text2: #8B95A8;
+    --text3: #4A5468;
+    --border: rgba(255,255,255,0.07);
+    --border2: rgba(255,255,255,0.12);
+    --mono: 'Space Mono', monospace;
+    --sans: 'DM Sans', sans-serif;
+  }
 
-.wrap{max-width:1180px;margin:0 auto;padding:0 5vw}
-section{padding:6rem 0}
+  * { margin: 0; padding: 0; box-sizing: border-box; }
 
-/* CHIPS */
-.chip{display:inline-flex;align-items:center;gap:5px;padding:4px 13px;border-radius:100px;font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
-.c-sky{background:rgba(14,165,233,.1);color:var(--sky);border:1px solid rgba(14,165,233,.25)}
-.c-green{background:rgba(16,185,129,.1);color:var(--green);border:1px solid rgba(16,185,129,.25)}
-.c-gold{background:rgba(251,191,36,.12);color:#b45309;border:1px solid rgba(251,191,36,.3)}
-.c-coral{background:rgba(244,63,94,.09);color:var(--coral);border:1px solid rgba(244,63,94,.2)}
-.c-purple{background:rgba(139,92,246,.1);color:var(--purple);border:1px solid rgba(139,92,246,.25)}
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    min-height: 100vh;
+    display: flex;
+  }
 
-/* BUTTONS */
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:10px;font-family:inherit;font-size:.92rem;font-weight:700;cursor:pointer;border:none;transition:transform .2s,box-shadow .2s;white-space:nowrap}
-.btn:active{transform:scale(.97)}
-.btn-sky{background:var(--sky);color:var(--ink);box-shadow:0 6px 24px rgba(14,165,233,.3)}
-.btn-sky:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(14,165,233,.45)}
-.btn-outline{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.2)}
-.btn-outline:hover{border-color:var(--sky);background:rgba(14,165,233,.07);transform:translateY(-2px)}
-.btn-dark{background:var(--ink2);color:var(--white)}
-.btn-dark:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,.3)}
+  /* ── SIDEBAR ── */
+  .sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: var(--bg2);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0; left: 0; bottom: 0;
+    z-index: 100;
+  }
 
-/* SH */
-.sh{margin-bottom:3rem}
-.sh .ey{margin-bottom:.7rem}
-.sh h2{font-size:clamp(2rem,3.8vw,3rem);font-weight:800;color:var(--ink);letter-spacing:-.03em;line-height:1.1}
-.sh h2 em{font-style:normal;color:var(--sky)}
-.sh p{margin-top:.7rem;font-size:.97rem;color:var(--muted);max-width:510px;line-height:1.72}
-.sh.c{text-align:center}.sh.c p{margin:0.7rem auto 0}
+  .sidebar-logo {
+    padding: 24px 20px;
+    border-bottom: 1px solid var(--border);
+  }
 
-/* ════ NAVBAR ════ */
-nav{
-  position:fixed;inset:0 0 auto;z-index:200;height:64px;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:0 5vw;
-  background:rgba(8,13,20,.93);
-  backdrop-filter:blur(18px);
-  border-bottom:1px solid rgba(255,255,255,.05);
-}
-.logo{display:flex;align-items:center;gap:9px}
-.logo-m{
-  width:36px;height:36px;border-radius:9px;
-  background:linear-gradient(135deg,var(--sky),var(--cyan));
-  display:flex;align-items:center;justify-content:center;
-  font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:var(--ink);letter-spacing:.05em;
-}
-.logo-t{font-family:'Bebas Neue',sans-serif;font-size:1.45rem;letter-spacing:.06em;color:var(--white)}
-.logo-t b{color:var(--sky)}
-.nl{display:flex;align-items:center;gap:1.8rem}
-.nl a{font-size:.82rem;font-weight:600;color:rgba(255,255,255,.55);transition:color .15s}
-.nl a:hover{color:var(--white)}
-.nl .cta{background:var(--sky);color:var(--ink)!important;padding:7px 18px;border-radius:8px;font-weight:700!important}
-.nl .cta:hover{background:var(--cyan)!important;transform:scale(1.04)}
+  .sidebar-logo h1 {
+    font-family: var(--mono);
+    font-size: 16px;
+    color: var(--accent);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
 
-/* ════ HERO ════ */
-.hero{
-  min-height:100vh;padding-top:64px;
-  display:grid;grid-template-columns:1fr 1fr;
-  background:var(--ink);overflow:hidden;position:relative;
-}
-.hero-l{
-  display:flex;flex-direction:column;justify-content:center;
-  padding:5rem 5vw 5rem 5vw;position:relative;z-index:2;
-}
-.hero-kicker{margin-bottom:1.3rem;display:flex;align-items:center;gap:.8rem}
-.hero-rating{display:flex;align-items:center;gap:.4rem;font-size:.78rem;color:rgba(255,255,255,.5);font-weight:600}
-.hero-rating span{color:var(--gold);font-size:.9rem}
-.hero-h1{
-  font-family:'Bebas Neue',sans-serif;
-  font-size:clamp(3.8rem,7.5vw,8rem);
-  color:var(--white);line-height:.9;letter-spacing:.01em;
-  margin-bottom:1.4rem;
-}
-.hero-h1 em{font-style:normal;
-  background:linear-gradient(90deg,var(--sky),var(--cyan));
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
-}
-.hero-sub{font-size:1rem;color:rgba(255,255,255,.55);line-height:1.75;max-width:460px;margin-bottom:2.2rem;font-weight:400}
-.hero-sub strong{color:rgba(255,255,255,.85)}
-.hero-btns{display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:2.8rem}
-.hero-divider{height:1px;background:rgba(255,255,255,.07);margin-bottom:2rem;max-width:460px}
-.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
-.hs{display:flex;flex-direction:column}
-.hs-n{font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--sky);line-height:1}
-.hs-l{font-size:.7rem;color:rgba(255,255,255,.35);font-weight:600;text-transform:uppercase;letter-spacing:.07em;margin-top:2px}
+  .sidebar-logo span {
+    font-size: 11px;
+    color: var(--text3);
+    display: block;
+    margin-top: 4px;
+  }
 
-.hero-r{position:relative;overflow:hidden}
-.hero-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6}
-.hero-r::before{
-  content:'';position:absolute;inset:0;z-index:1;
-  background:linear-gradient(to right,var(--ink) 0%,rgba(8,13,20,.2) 60%),
-             linear-gradient(to top,var(--ink) 0%,transparent 35%);
-}
-.hero-float{
-  position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);z-index:3;
-  background:rgba(8,13,20,.82);backdrop-filter:blur(14px);
-  border:1px solid rgba(14,165,233,.25);border-radius:12px;
-  padding:.9rem 1.4rem;display:flex;align-items:center;gap:.9rem;white-space:nowrap;
-}
-.hf-stars{color:var(--gold);font-size:.85rem;letter-spacing:2px}
-.hf-txt{font-size:.8rem;font-weight:700;color:var(--white)}
-.hf-txt span{color:rgba(255,255,255,.4);font-weight:400}
+  .sidebar-nav {
+    flex: 1;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
 
-/* ════ STRIP ════ */
-.strip{background:var(--sky);padding:1.6rem 0}
-.strip-in{display:flex;justify-content:center;gap:4rem;flex-wrap:wrap}
-.ss .n{font-family:'Bebas Neue',sans-serif;font-size:2.6rem;color:var(--ink);line-height:1;text-align:center}
-.ss .l{font-size:.72rem;font-weight:700;color:rgba(8,13,20,.55);text-transform:uppercase;letter-spacing:.08em;text-align:center;margin-top:2px}
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: var(--text2);
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.15s;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+  }
 
-/* ════ PROGRAMS ════ */
-#programlar{background:var(--off)}
-.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.pc{
-  background:var(--white);border-radius:18px;overflow:hidden;
-  border:1.5px solid rgba(8,13,20,.06);
-  transition:transform .28s cubic-bezier(.22,.68,0,1.2),box-shadow .28s,border-color .28s;
-}
-.pc:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(8,13,20,.09);border-color:rgba(14,165,233,.4)}
-.pc-img{width:100%;height:170px;object-fit:cover;display:block}
-.pc-b{padding:1.4rem}
-.pc-b .chip{margin-bottom:.6rem}
-.pc-b h3{font-size:1.15rem;font-weight:800;color:var(--ink);margin-bottom:.4rem;letter-spacing:-.02em}
-.pc-b p{font-size:.85rem;color:var(--muted);line-height:1.65}
-.pc-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:1rem}
-.pt{font-size:.68rem;font-weight:600;padding:3px 9px;border-radius:100px;background:var(--off);color:#4a6072}
-.pc.dark{background:var(--ink2);border-color:rgba(14,165,233,.2)}
-.pc.dark h3{color:var(--white)}
-.pc.dark p{color:rgba(255,255,255,.45)}
-.pc.dark .pt{background:rgba(255,255,255,.07);color:rgba(255,255,255,.5)}
+  .nav-item:hover { background: var(--bg3); color: var(--text); }
+  .nav-item.active { background: var(--accent-dim); color: var(--accent); }
+  .nav-item .nav-icon { font-size: 16px; width: 20px; text-align: center; }
 
-/* ════ SU KORKUSU ════ */
-#su-korkusu{background:var(--ink2);position:relative;overflow:hidden}
-#su-korkusu::before{
-  content:'';position:absolute;
-  width:600px;height:600px;border-radius:50%;
-  background:radial-gradient(circle,rgba(14,165,233,.1),transparent 65%);
-  top:-200px;right:-150px;pointer-events:none;
-}
-.fw{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center;position:relative;z-index:1}
-.fl .sh h2{color:var(--white)}
-.fl .sh p{color:rgba(255,255,255,.45)}
-.berkay{
-  display:flex;align-items:center;gap:1.1rem;
-  background:rgba(14,165,233,.07);
-  border:1px solid rgba(14,165,233,.2);
-  border-radius:14px;padding:1.2rem;margin-bottom:1.8rem;
-}
-.ba{width:60px;height:60px;border-radius:50%;overflow:hidden;flex-shrink:0;border:2px solid var(--sky)}
-.ba img{width:100%;height:100%;object-fit:cover}
-.bn{font-size:1.05rem;font-weight:800;color:var(--white)}
-.bt{font-size:.75rem;color:var(--sky);font-weight:600;margin-top:2px}
-.bc{font-size:.72rem;color:rgba(255,255,255,.35);margin-top:3px}
-.steps{display:flex;flex-direction:column;gap:.85rem}
-.step{
-  display:flex;align-items:flex-start;gap:.9rem;
-  background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);
-  border-radius:12px;padding:1rem 1.1rem;
-  transition:background .2s,border-color .2s;
-}
-.step:hover{background:rgba(14,165,233,.07);border-color:rgba(14,165,233,.2)}
-.sn{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:var(--sky);min-width:28px;line-height:1}
-.step h4{font-size:.9rem;font-weight:700;color:var(--white);margin-bottom:2px}
-.step p{font-size:.8rem;color:rgba(255,255,255,.4);line-height:1.5}
-.fr{display:flex;flex-direction:column;gap:1rem}
-.fi{width:100%;height:250px;object-fit:cover;border-radius:18px;opacity:.65;border:1px solid rgba(255,255,255,.07)}
-.fm-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
-.fm{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:1rem;text-align:center}
-.fm .n{font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--sky);line-height:1}
-.fm .l{font-size:.7rem;color:rgba(255,255,255,.35);margin-top:3px;font-weight:500}
+  .sidebar-user {
+    padding: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
 
-/* ════ REVIEWS ════ */
-#yorumlar{background:var(--white)}
-.rh{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.5rem;margin-bottom:2.5rem}
-.gscore{
-  display:flex;align-items:center;gap:1rem;
-  background:var(--off);border:1.5px solid rgba(8,13,20,.07);border-radius:14px;padding:1rem 1.5rem;
-}
-.glogo{font-size:.82rem;font-weight:900}
-.gb{color:#4285F4}.gr{color:#EA4335}.gy{color:#FBBC05}.gg{color:#34A853}
-.sn2{font-family:'Bebas Neue',sans-serif;font-size:2.8rem;color:var(--ink);line-height:1}
-.sstars{color:var(--gold);font-size:.9rem;letter-spacing:2px}
-.scnt{font-size:.72rem;color:var(--muted);margin-top:2px}
-.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.rc{
-  background:var(--off);border:1.5px solid rgba(8,13,20,.06);border-radius:18px;padding:1.6rem;
-  position:relative;
-  transition:transform .28s cubic-bezier(.22,.68,0,1.2),box-shadow .28s,border-color .28s;
-}
-.rc:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(8,13,20,.08);border-color:rgba(14,165,233,.3)}
-.rc::after{
-  content:'G';position:absolute;top:1.1rem;right:1.3rem;
-  font-size:1rem;font-weight:900;color:rgba(66,133,244,.12);
-}
-.rav{display:flex;align-items:center;gap:.75rem;margin-bottom:.9rem}
-.ravatar{
-  width:42px;height:42px;border-radius:50%;flex-shrink:0;
-  display:flex;align-items:center;justify-content:center;
-  font-size:.95rem;font-weight:800;color:var(--white);
-}
-.a1{background:linear-gradient(135deg,#4285F4,var(--sky))}
-.a2{background:linear-gradient(135deg,var(--purple),#7c3aed)}
-.a3{background:linear-gradient(135deg,#34A853,var(--green))}
-.a4{background:linear-gradient(135deg,#EA4335,var(--coral))}
-.a5{background:linear-gradient(135deg,#14b8a6,var(--sky))}
-.a6{background:linear-gradient(135deg,#FBBC05,#f97316)}
-.rname{font-size:.88rem;font-weight:700;color:var(--ink)}
-.rdate{font-size:.7rem;color:var(--muted);margin-top:1px}
-.rstars{color:var(--gold);font-size:.82rem;letter-spacing:1px;margin-bottom:.7rem}
-.rtxt{font-size:.86rem;color:var(--slate,#2a3f52);line-height:1.72}
-.rtag{display:inline-block;margin-top:.9rem;font-size:.68rem;font-weight:700;padding:3px 10px;border-radius:100px}
-.tg-fear{background:rgba(14,165,233,.1);color:var(--sky)}
-.tg-social{background:rgba(139,92,246,.1);color:var(--purple)}
-.tg-child{background:rgba(16,185,129,.1);color:var(--green)}
-.tg-adult{background:rgba(251,191,36,.1);color:#b45309}
+  .user-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; color: #000; font-size: 14px;
+    flex-shrink: 0;
+  }
 
-/* ════ GALLERY ════ */
-#galeri{background:var(--white);padding-bottom:0}
-.gmos{
-  display:grid;grid-template-columns:1.5fr 1fr 1fr;
-  grid-template-rows:230px 230px;gap:8px;margin-top:2.5rem;
-}
-.gi{position:relative;overflow:hidden}
-.gi:first-child{grid-row:1/3}
-.gi img{width:100%;height:100%;object-fit:cover;transition:transform .45s cubic-bezier(.22,.68,0,1.2);display:block}
-.gi:hover img{transform:scale(1.07)}
+  .user-info { flex: 1; overflow: hidden; }
+  .user-name { font-size: 13px; font-weight: 600; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .user-role { font-size: 11px; color: var(--accent); }
 
-/* ════ WHY ════ */
-#neden-biz{background:var(--off)}
-.wg{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
-.wfs{display:flex;flex-direction:column;gap:1rem;margin-top:1.8rem}
-.wf{
-  display:flex;gap:.9rem;align-items:flex-start;
-  background:var(--white);border:1.5px solid rgba(8,13,20,.06);
-  border-radius:12px;padding:1.1rem;
-  transition:border-color .2s,transform .2s cubic-bezier(.22,.68,0,1.2);
-}
-.wf:hover{border-color:var(--sky);transform:translateX(4px)}
-.wfi{
-  width:42px;height:42px;border-radius:9px;flex-shrink:0;
-  background:rgba(14,165,233,.09);
-  display:flex;align-items:center;justify-content:center;
-  font-size:1.25rem;border:1px solid rgba(14,165,233,.18);
-}
-.wft h4{font-size:.9rem;font-weight:700;color:var(--ink);margin-bottom:2px}
-.wft p{font-size:.8rem;color:var(--muted);line-height:1.6}
-.wvis{border-radius:18px;overflow:hidden;position:relative;box-shadow:0 24px 60px rgba(8,13,20,.15)}
-.wimg{width:100%;height:340px;object-fit:cover;display:block;opacity:.6}
-.wov{
-  position:absolute;inset:0;
-  background:linear-gradient(to top,rgba(8,13,20,.9) 0%,rgba(8,13,20,.2) 50%,transparent 80%);
-  display:flex;flex-direction:column;justify-content:flex-end;padding:1.8rem;
-}
-.wov h3{font-family:'Bebas Neue',sans-serif;font-size:1.9rem;color:var(--white);letter-spacing:.02em;margin-bottom:.4rem}
-.wov p{font-size:.85rem;color:rgba(255,255,255,.45);line-height:1.6;margin-bottom:.9rem}
-.cl{display:flex;flex-direction:column;gap:.5rem}
-.ci{display:flex;align-items:center;gap:.55rem;font-size:.8rem;color:rgba(255,255,255,.65)}
-.ci::before{content:'✓';width:18px;height:18px;background:rgba(14,165,233,.22);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.6rem;font-weight:800;color:var(--sky);flex-shrink:0}
+  .logout-btn {
+    background: none; border: none; cursor: pointer;
+    color: var(--text3); font-size: 16px; padding: 4px;
+    transition: color 0.15s;
+  }
+  .logout-btn:hover { color: var(--red); }
 
-/* ════ FAQ ════ */
-#sss{background:var(--white)}
-.fl2{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem;align-items:start}
-.fsb{position:sticky;top:80px}
-.fsb h2{font-size:2.4rem;font-weight:800;color:var(--ink);letter-spacing:-.03em;line-height:1.1;margin-bottom:.7rem}
-.fsb p{font-size:.92rem;color:var(--muted);line-height:1.7;margin-bottom:1.5rem}
-.flist{display:flex;flex-direction:column;gap:.75rem}
-.fi2{background:var(--off);border:1.5px solid rgba(8,13,20,.07);border-radius:12px;overflow:hidden;transition:border-color .2s}
-.fi2.open{border-color:var(--sky)}
-.fq{
-  display:flex;justify-content:space-between;align-items:center;gap:1rem;
-  padding:1rem 1.3rem;cursor:pointer;
-  font-size:.88rem;font-weight:700;color:var(--ink);user-select:none;
-}
-.fa2{
-  width:24px;height:24px;border-radius:50%;flex-shrink:0;
-  background:rgba(8,13,20,.06);
-  display:flex;align-items:center;justify-content:center;
-  font-size:.6rem;color:var(--muted);
-  transition:transform .3s,background .2s,color .2s;
-}
-.fi2.open .fa2{transform:rotate(180deg);background:var(--sky);color:var(--ink)}
-.fans{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .2s}
-.fi2.open .fans{max-height:300px;padding:0 1.3rem 1.1rem}
-.fans p{font-size:.84rem;color:var(--muted);line-height:1.75}
+  /* ── MAIN ── */
+  .main {
+    margin-left: 240px;
+    flex: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
 
-/* ════ CONTACT ════ */
-#iletisim{background:var(--ink2);position:relative;overflow:hidden}
-#iletisim::before{
-  content:'';position:absolute;
-  width:500px;height:500px;border-radius:50%;
-  background:radial-gradient(circle,rgba(14,165,233,.11),transparent 65%);
-  top:-200px;right:-100px;pointer-events:none;
-}
-.cw{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;position:relative;z-index:1}
-.ctl .sh h2{color:var(--white)}
-.ctl .sh p{color:rgba(255,255,255,.45)}
-.ctis{display:flex;flex-direction:column;gap:.75rem;margin-top:1.8rem}
-.cti{
-  display:flex;align-items:center;gap:.9rem;
-  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);
-  border-radius:11px;padding:.85rem 1.1rem;transition:border-color .2s;
-}
-.cti:hover{border-color:rgba(14,165,233,.3)}
-.cti-i{font-size:1rem;width:32px;text-align:center}
-.cti-t{font-size:.82rem;color:rgba(255,255,255,.6)}
-.cti-t strong{display:block;color:var(--white);font-size:.77rem;margin-bottom:1px}
-.cf{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:1.8rem;backdrop-filter:blur(12px)}
-.fr2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-bottom:.9rem}
-.fg{display:flex;flex-direction:column;gap:.35rem}
-.fg label{font-size:.68rem;font-weight:700;color:rgba(255,255,255,.35);letter-spacing:.08em;text-transform:uppercase}
-.fg input,.fg select,.fg textarea{
-  background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.09);
-  border-radius:8px;padding:.65rem .9rem;color:var(--white);
-  font-family:inherit;font-size:.88rem;outline:none;
-  transition:border-color .2s,background .2s;
-}
-.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--sky);background:rgba(255,255,255,.09)}
-.fg input::placeholder,.fg textarea::placeholder{color:rgba(255,255,255,.2)}
-.fg select option{background:var(--ink2)}
-.fg-full{grid-column:1/-1}
-textarea{resize:vertical;min-height:80px}
-.fbtn{
-  width:100%;margin-top:.4rem;padding:13px;border:none;cursor:pointer;
-  background:var(--sky);border-radius:10px;
-  color:var(--ink);font-family:inherit;font-size:.95rem;font-weight:800;
-  transition:background .2s,transform .2s,box-shadow .2s;
-}
-.fbtn:hover{background:var(--cyan);transform:translateY(-2px);box-shadow:0 8px 28px rgba(14,165,233,.4)}
+  .topbar {
+    padding: 20px 32px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--bg2);
+    position: sticky; top: 0; z-index: 50;
+  }
 
-/* ════ FOOTER ════ */
-footer{
-  background:var(--ink);padding:1.8rem 5vw;
-  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;
-  border-top:1px solid rgba(255,255,255,.05);
-}
-footer p{font-size:.76rem;color:rgba(255,255,255,.25)}
-.ftl{display:flex;gap:1.4rem;flex-wrap:wrap}
-.ftl a{font-size:.76rem;color:rgba(255,255,255,.25);transition:color .15s}
-.ftl a:hover{color:var(--sky)}
+  .page-title { font-size: 20px; font-weight: 600; }
+  .page-subtitle { font-size: 12px; color: var(--text3); margin-top: 2px; }
 
-/* ════ RESPONSIVE ════ */
-@media(max-width:1024px){
-  .pg,.rg,.tg{grid-template-columns:1fr 1fr}
-  .fw,.wg,.fl2{grid-template-columns:1fr;gap:3rem}
-  .wvis{display:none}
-}
-@media(max-width:720px){
-  .nl{display:none}
-  .hero{grid-template-columns:1fr}
-  .hero-r{display:none}
-  .pg,.rg,.tg{grid-template-columns:1fr}
-  .cw{grid-template-columns:1fr;gap:2.5rem}
-  .fr2{grid-template-columns:1fr}
-  .gmos{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,170px)}
-  .gi:first-child{grid-row:1;grid-column:1/3}
-  .strip-in{gap:2rem}
-  section{padding:4rem 0}
-  .fl2{grid-template-columns:1fr}
-}
+  .topbar-actions { display: flex; gap: 10px; align-items: center; }
 
-/* ════ REVEAL ════ */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .5s ease,transform .5s ease}
-.rv.in{opacity:1;transform:none}
-.rv-l{opacity:0;transform:translateX(-22px);transition:opacity .5s ease,transform .5s ease}
-.rv-l.in{opacity:1;transform:none}
-.rv-r{opacity:0;transform:translateX(22px);transition:opacity .5s ease,transform .5s ease}
-.rv-r.in{opacity:1;transform:none}
+  /* ── BUTTONS ── */
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 9px 16px; border-radius: 10px;
+    font-size: 13px; font-weight: 600; cursor: pointer;
+    border: none; transition: all 0.15s; font-family: var(--sans);
+  }
+  .btn-primary { background: var(--accent); color: #000; }
+  .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
+  .btn-ghost { background: var(--bg3); color: var(--text2); border: 1px solid var(--border); }
+  .btn-ghost:hover { color: var(--text); border-color: var(--border2); }
+  .btn-danger { background: var(--red-dim); color: var(--red); border: 1px solid rgba(255,71,87,0.2); }
+  .btn-danger:hover { background: var(--red); color: #fff; }
+  .btn-sm { padding: 6px 12px; font-size: 12px; border-radius: 8px; }
+  .btn-success { background: var(--green-dim); color: var(--green); border: 1px solid rgba(0,200,122,0.2); }
+  .btn-success:hover { background: var(--green); color: #000; }
 
-@media(max-width:720px){
-  .price-grid{grid-template-columns:1fr!important}
-  #blog .wrap > div{grid-template-columns:1fr!important;gap:2.5rem}
-}
+  /* ── CONTENT ── */
+  .content { padding: 28px 32px; flex: 1; }
 
-/* Hero wave */
-.hero{background:linear-gradient(135deg,#060c14 0%,#0a1929 60%,#0d2137 100%)}
-.hero-l{padding:5rem 4vw 5rem 5vw}
-.hero-h1{text-shadow:0 4px 40px rgba(14,165,233,.2)}
+  /* ── STAT CARDS ── */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+  }
 
-/* Hero-r enhanced */
-.hero-r::after{
-  content:'';position:absolute;
-  bottom:-1px;left:0;right:0;height:120px;z-index:2;
-  background:linear-gradient(to top,var(--off),transparent);
-}
+  .stat-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+  }
 
-/* Animated background pulse on hero */
-@keyframes heroBg{
-  0%,100%{opacity:1}
-  50%{opacity:.85}
-}
-.hero-r img{animation:heroBg 6s ease-in-out infinite}
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--accent);
+  }
 
+  .stat-card.blue::before { background: var(--blue); }
+  .stat-card.green::before { background: var(--green); }
+  .stat-card.red::before { background: var(--red); }
+  .stat-card.yellow::before { background: var(--yellow); }
 
-/* Enhanced hero right */
-.hero-r{background:var(--ink)}
-.hero-r img{
-  width:100%;height:100%;object-fit:cover;
-  opacity:.75;
-  transition:opacity 1s ease;
-}
-.hero-r::before{
-  content:'';position:absolute;inset:0;z-index:1;
-  background:
-    linear-gradient(to right, rgba(6,12,20,.98) 0%, rgba(6,12,20,.6) 45%, rgba(6,12,20,.1) 100%),
-    linear-gradient(to top, rgba(6,12,20,.8) 0%, transparent 40%);
-}
-/* Subtle animated scan line */
-.hero-r::after{
-  content:'';position:absolute;
-  bottom:0;left:0;right:0;height:1px;z-index:2;
-  background:linear-gradient(to right,transparent,var(--sky),transparent);
-  opacity:.4;
-}
+  .stat-label { font-size: 11px; color: var(--text3); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
+  .stat-value { font-family: var(--mono); font-size: 28px; font-weight: 700; color: var(--text); }
+  .stat-sub { font-size: 11px; color: var(--text3); margin-top: 6px; }
+  .stat-icon { position: absolute; top: 16px; right: 16px; font-size: 22px; opacity: 0.4; }
 
+  /* ── TABLE ── */
+  .table-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+
+  .table-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .table-title { font-size: 14px; font-weight: 600; }
+
+  .search-input {
+    background: var(--bg4);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    color: var(--text);
+    font-size: 13px;
+    font-family: var(--sans);
+    outline: none;
+    width: 220px;
+    transition: border-color 0.15s;
+  }
+  .search-input:focus { border-color: var(--accent); }
+  .search-input::placeholder { color: var(--text3); }
+
+  table { width: 100%; border-collapse: collapse; }
+  th {
+    padding: 12px 20px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg4);
+  }
+  td {
+    padding: 13px 20px;
+    font-size: 13px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+
+  /* ── BADGES ── */
+  .badge {
+    display: inline-flex; align-items: center;
+    padding: 3px 10px; border-radius: 20px;
+    font-size: 11px; font-weight: 600;
+  }
+  .badge-green { background: var(--green-dim); color: var(--green); }
+  .badge-red { background: var(--red-dim); color: var(--red); }
+  .badge-yellow { background: var(--yellow-dim); color: var(--yellow); }
+  .badge-blue { background: rgba(0,102,255,0.12); color: #4D94FF; }
+  .badge-accent { background: var(--accent-dim); color: var(--accent); }
+
+  /* ── MODAL ── */
+  .modal-overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+  }
+  .modal-overlay.open { display: flex; }
+
+  .modal {
+    background: var(--bg2);
+    border: 1px solid var(--border2);
+    border-radius: 20px;
+    width: 560px;
+    max-width: 95vw;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 28px;
+    animation: modalIn 0.2s ease;
+  }
+
+  @keyframes modalIn {
+    from { opacity: 0; transform: scale(0.95) translateY(10px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  .modal-title {
+    font-size: 18px; font-weight: 600;
+    margin-bottom: 20px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .modal-close { background: none; border: none; color: var(--text3); font-size: 20px; cursor: pointer; }
+  .modal-close:hover { color: var(--text); }
+
+  /* ── FORM ── */
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-grid.single { grid-template-columns: 1fr; }
+
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-group.span2 { grid-column: span 2; }
+
+  label { font-size: 12px; font-weight: 600; color: var(--text2); text-transform: uppercase; letter-spacing: 0.5px; }
+
+  input, select, textarea {
+    background: var(--bg4);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    color: var(--text);
+    font-size: 13px;
+    font-family: var(--sans);
+    outline: none;
+    transition: border-color 0.15s;
+  }
+  input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+  input::placeholder, textarea::placeholder { color: var(--text3); }
+  select option { background: var(--bg3); }
+  textarea { resize: vertical; min-height: 80px; }
+
+  .form-actions {
+    display: flex; gap: 10px; justify-content: flex-end;
+    margin-top: 20px; padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+
+  /* ── PAGES ── */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* ── LOGIN ── */
+  #login-screen {
+    position: fixed; inset: 0;
+    background: var(--bg);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 9999;
+  }
+  #login-screen.hidden { display: none; }
+
+  .login-card {
+    background: var(--bg2);
+    border: 1px solid var(--border2);
+    border-radius: 24px;
+    padding: 40px;
+    width: 380px;
+    text-align: center;
+  }
+
+  .login-logo {
+    font-family: var(--mono);
+    font-size: 20px;
+    color: var(--accent);
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+  }
+  .login-sub { font-size: 13px; color: var(--text3); margin-bottom: 32px; }
+
+  .login-form { display: flex; flex-direction: column; gap: 12px; text-align: left; }
+  .login-btn {
+    margin-top: 8px;
+    width: 100%; padding: 12px;
+    background: var(--accent); color: #000;
+    border: none; border-radius: 12px;
+    font-size: 14px; font-weight: 700;
+    cursor: pointer; font-family: var(--sans);
+    transition: opacity 0.15s;
+  }
+  .login-btn:hover { opacity: 0.9; }
+
+  .error-msg {
+    color: var(--red); font-size: 12px;
+    background: var(--red-dim); padding: 10px 14px;
+    border-radius: 8px; display: none;
+  }
+
+  /* ── LOADING ── */
+  .loading {
+    display: flex; align-items: center; justify-content: center;
+    padding: 60px; color: var(--text3); gap: 10px;
+  }
+
+  .spinner {
+    width: 20px; height: 20px;
+    border: 2px solid var(--border);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ── TOAST ── */
+  .toast {
+    position: fixed; bottom: 24px; right: 24px;
+    background: var(--bg3);
+    border: 1px solid var(--border2);
+    border-radius: 12px;
+    padding: 14px 20px;
+    font-size: 13px; font-weight: 500;
+    display: flex; align-items: center; gap: 10px;
+    z-index: 9999;
+    transform: translateY(100px); opacity: 0;
+    transition: all 0.3s ease;
+    max-width: 320px;
+  }
+  .toast.show { transform: translateY(0); opacity: 1; }
+  .toast.success { border-left: 3px solid var(--green); }
+  .toast.error { border-left: 3px solid var(--red); }
+
+  /* ── CONFIRM ── */
+  .confirm-overlay {
+    display: none; position: fixed; inset: 0;
+    background: rgba(0,0,0,0.6); z-index: 2000;
+    align-items: center; justify-content: center;
+  }
+  .confirm-overlay.open { display: flex; }
+  .confirm-box {
+    background: var(--bg2); border: 1px solid var(--border2);
+    border-radius: 16px; padding: 28px; width: 340px; text-align: center;
+  }
+  .confirm-title { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+  .confirm-msg { font-size: 13px; color: var(--text2); margin-bottom: 20px; }
+  .confirm-actions { display: flex; gap: 10px; justify-content: center; }
+
+  /* ── CHAT ── */
+  .chat-msg {
+    display: flex; gap: 10px;
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--border);
+    align-items: flex-start;
+  }
+  .chat-avatar {
+    width: 32px; height: 32px; border-radius: 50%;
+    background: var(--bg4); display: flex; align-items: center;
+    justify-content: center; font-size: 12px; font-weight: 700;
+    flex-shrink: 0; color: var(--accent);
+  }
+  .chat-body { flex: 1; }
+  .chat-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+  .chat-user { font-size: 13px; font-weight: 600; }
+  .chat-time { font-size: 11px; color: var(--text3); }
+  .chat-text { font-size: 13px; color: var(--text2); line-height: 1.5; }
+  .chat-actions { display: flex; gap: 6px; margin-top: 6px; }
+
+  /* ── NOTIFICATION FORM ── */
+  .notif-preview {
+    background: var(--bg4); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; margin-top: 12px;
+  }
+  .notif-preview-title { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+  .notif-preview-msg { font-size: 12px; color: var(--text2); }
+
+  /* ── EMPTY STATE ── */
+  .empty { padding: 48px; text-align: center; color: var(--text3); }
+  .empty-icon { font-size: 36px; margin-bottom: 12px; opacity: 0.5; }
+  .empty-text { font-size: 14px; }
+
+  /* ── SCROLLBAR ── */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--bg4); border-radius: 3px; }
+
+  /* ── CHECKBOX ── */
+  .checkbox-group { display: flex; align-items: center; gap: 8px; }
+  .checkbox-group input[type="checkbox"] {
+    width: 16px; height: 16px; cursor: pointer;
+    accent-color: var(--accent); padding: 0;
+  }
+  .checkbox-group label { font-size: 13px; color: var(--text2); font-weight: 400; text-transform: none; letter-spacing: 0; cursor: pointer; }
+
+  .tags-input { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag-chip { background: var(--accent-dim); color: var(--accent); padding: 4px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; cursor: pointer; border: 1px solid transparent; }
+  .tag-chip.selected { border-color: var(--accent); }
+
+  .section-divider { height: 1px; background: var(--border); margin: 20px 0; }
 </style>
 </head>
 <body>
 
-<!-- NAVBAR -->
-<nav>
-  <a href="#" class="logo" aria-label="Morka Yüzme Kulübü Ana Sayfa">
-    <img src="data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAKAAoADASIAAhEBAxEB/8QAHQABAAEFAQEBAAAAAAAAAAAAAAECBQYHCAQDCf/EAGMQAAEDAwEFBQQFBQgMBhEFAAEAAgMEBREGBxIhMUETUWFxgQgikaEUMkKxwRUjUmLRFjNygpKz4fAXJDZDU3WUorLC0tMYVWOEk/EJJSYnNDVGVmRlc3SDhZWjtCg3OFSk/8QAGwEBAAIDAQEAAAAAAAAAAAAAAAEFAwQGAgf/xAA9EQACAgIABAMFBwMDAwMFAAAAAQIDBBEFEiExQVFhBhMicaEUMoGRsdHwI8HhM0JSFVRiFiTxNHKCkqL/2gAMAwEAAhEDEQA/AOyEREAREQBERASChzlApQghFKIQEREBBTj3JkJnHVASoOEJUIToFERCQiIgCIiAIiIAiKQEI2ApREICIiAIiIAqeSqUISmQilSg2UoqlSUCYREQkIinCAhFOEQjZGFI5KUQbKVJ5KDxRCQiIgAUqEQhoqRRlMoNEooBypQgIiIAiKMoCUREAREQBEUICURQgJRFSeaEokkqMopwgI5oVICFBsjCkclCBAypFT1VSDQREQgpRMIh6CIiAImFOEGwFKIh5CIoygJREQEEJxUqCgIREQ9BERAEREAREQBSAoHNVIQxyRFTlBoqz0RUplBoqRU5UgoNEoiIQEREAREQBERAQR3KFUiE7KRzVSIgYRRlQg0VIqcoUGiSFCZRCUEREAREQBERABzVSpHNVIQwiIhBGEIHcpUIAFKpHNVISwiIhAVIVSICD5KURAFClEBClEQBERAUnmikqMIeggTCFAVIqQVOUI0SqTzQKpARhTyREICIiAIigoBlQiIegFKhAhDRUqSpyFCBBERCQiIgCIiAIiIAPFCSiIAUREAREQBEQIBlSCoRCNFSKAUQaJRFCEEooUoAiIgCgqVBQlEIiISEREAREQBERAEQIOaAKRyQplATyRRlSh5CIiAKkqpUoSic+CjKIhJIKlUqpCGgiIhAREQBERAQeSgKpRhCUMqCpwoKDoSOKlQOSlAwqTzUkqECCIiEhSoHNVIQwiIhAREQBUlVKkoSgiDmpQbIRCiEhOiKUIbIRCmUJCIiAIiIAiIgCImEARMJhAEREAREQBERAEREBI5KFV0VOEITCkKMJyQl9SpERDyEREBSUVSpQlBEwiEhERASAiZTPFCOrJVJ5oSmUCQKIiEhERATlQURBoFERAMIiIApChVIQwiIhARFAygJREQBERAFBClEAUEqVCAhFOEwhOyMJhVIg2UjgqlAUoGERM9UICKMoChOiUREIKeqqREJ2FT1VSINkDgpUEoSgB5KERAgiIhIREQBEQICQpREPIREQBQQpRAUohRD0EREAQc0QICpFAKlDyFClEAREQBEUICVCZTKE9SVBClEIKUQoh6CIiAIEVSENkYTClEIIwoKqRCdlKKSFBCDYREQkIiIAOaqREIYREQgIiIAiIgIyEBUIhOicqVSFUgYREQgIiIAijKIAQpHBEQnZBCg56qpOaDZSg5qcIUGyUUBShARQSoKE6GUyiIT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" alt="Morka Yüzme Kulübü Logo" style="height:46px;width:auto;filter:drop-shadow(0 2px 6px rgba(14,165,233,.35))"/>
-  </a>
-  <div class="nl">
-    <a href="#programlar">Programlar</a>
-    <a href="#su-korkusu">Su Korkusu</a>
-    <a href="#yorumlar">Yorumlar</a>
-    <a href="#sss">S.S.S.</a>
-    <a href="#iletisim" class="cta">Deneme Dersi →</a>
-  </div>
-</nav>
-
-<!-- HERO -->
-<section class="hero" aria-label="Morka Yüzme Kulübü - Ankara'nın 1 Numaralı Yüzme Kursu">
-  <div class="hero-l">
-    <div class="hero-kicker">
-      <span class="chip c-sky">📍 Ankara · Çankaya</span>
-      <div class="hero-rating"><span>★★★★★</span> 5.0 · 124 Google yorumu</div>
-    </div>
-    <h1 class="hero-h1">ANKARA'NIN<br/><em>1 NUMARALI</em><br/>YÜZME KURSU</h1>
-    <p class="hero-sub">
-      3'ten 70 yaşa kadar bireysel ve grup dersleri. Su korkusu ve sosyal anksiyete için
-      özel program. <strong style="color:rgba(255,255,255,.9)">%100 başarı garantisi</strong> ile güvenli, profesyonel öğrenme ortamı.
-    </p>
-    <div class="hero-btns">
-      <a href="#iletisim" class="btn btn-sky" style="font-size:1rem;padding:15px 30px">🎯 Deneme Dersi Al</a>
-      <a href="https://wa.me/905535432162" target="_blank" class="btn btn-outline" style="gap:.6rem">
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        WhatsApp'tan Yaz
-      </a>
-    </div>
-    <div class="hero-divider"></div>
-    <div class="hero-stats">
-      <div class="hs"><span class="hs-n">%100</span><span class="hs-l">Başarı Garantisi</span></div>
-      <div class="hs"><span class="hs-n">500+</span><span class="hs-l">Mezun Öğrenci</span></div>
-      <div class="hs"><span class="hs-n">3–70</span><span class="hs-l">Yaş Aralığı</span></div>
-      <div class="hs"><span class="hs-n">5★</span><span class="hs-l">Google Puanı</span></div>
-    </div>
-  </div>
-  <div class="hero-r">
-    <img src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=1200&q=90" alt="Ankara yüzme kursu Morka Yüzme Kulübü - profesyonel havuz" loading="eager"/>
-    <div class="hero-float">
-      <div style="display:flex;align-items:center;gap:.7rem">
-        <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#4285F4,#22d3ee);display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:900;color:#fff;flex-shrink:0">G</div>
-        <div>
-          <div class="hf-stars">★★★★★</div>
-          <div class="hf-txt">124 Google Yorumu <span>· 5.0 / 5.0</span></div>
-        </div>
+<!-- LOGIN -->
+<div id="login-screen">
+  <div class="login-card">
+    <div class="login-logo">IPOTRACK</div>
+    <div class="login-sub">Admin Paneli · Giriş Yap</div>
+    <div class="login-form">
+      <div class="form-group">
+        <label>E-posta</label>
+        <input type="email" id="login-email" placeholder="admin@ipotrack.com">
       </div>
+      <div class="form-group">
+        <label>Şifre</label>
+        <input type="password" id="login-password" placeholder="••••••••">
+      </div>
+      <div class="error-msg" id="login-error"></div>
+      <button class="login-btn" onclick="doLogin()">Giriş Yap</button>
     </div>
-    <div style="position:absolute;top:2rem;right:2rem;z-index:3;background:rgba(8,13,20,.75);backdrop-filter:blur(12px);border:1px solid rgba(14,165,233,.3);border-radius:12px;padding:.85rem 1.2rem;text-align:center">
-      <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#10b981;line-height:1">%100</div>
-      <div style="font-size:.68rem;color:rgba(255,255,255,.5);font-weight:600;text-transform:uppercase;letter-spacing:.07em">Başarı Garantisi</div>
-    </div>
-  </div>
-</section>
-
-<!-- STRIP -->
-<div class="strip">
-  <div class="strip-in wrap">
-    <div class="ss"><div class="n">%100</div><div class="l">Başarı Oranı</div></div>
-    <div class="ss"><div class="n">500+</div><div class="l">Mutlu Öğrenci</div></div>
-    <div class="ss"><div class="n">200+</div><div class="l">Su Korkusu Yenen</div></div>
-    <div class="ss"><div class="n">15+</div><div class="l">Yıl Deneyim</div></div>
-    <div class="ss"><div class="n">3–70</div><div class="l">Yaş Aralığı</div></div>
   </div>
 </div>
 
-<!-- PROGRAMLAR -->
-<section id="programlar">
-  <div class="wrap">
-    <div class="sh">
-      <div class="ey"><span class="chip c-sky">Kurs Programları</span></div>
-      <h2>Her Yaşa, Her Seviyeye <em>Uygun</em></h2>
-      <p>Ankara'da yüzme öğrenmek için doğru adres. Bireysel veya grup, çocuk veya yetişkin — size özel program sunuyoruz.</p>
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <div class="sidebar-logo">
+    <h1>IPOTRACK</h1>
+    <span>Admin Paneli</span>
+  </div>
+  <nav class="sidebar-nav">
+    <button class="nav-item active" onclick="goPage('dashboard',this)">
+      <span class="nav-icon">📊</span> Dashboard
+    </button>
+    <button class="nav-item" onclick="goPage('ipos',this)">
+      <span class="nav-icon">📈</span> Halka Arzlar
+    </button>
+    <button class="nav-item" onclick="goPage('analyses',this)">
+      <span class="nav-icon">🔬</span> Analizler
+    </button>
+    <button class="nav-item" onclick="goPage('news',this)">
+      <span class="nav-icon">📰</span> Haberler
+    </button>
+    <button class="nav-item" onclick="goPage('notifications',this)">
+      <span class="nav-icon">🔔</span> Bildirimler
+    </button>
+    <button class="nav-item" onclick="goPage('users',this)">
+      <span class="nav-icon">👥</span> Kullanıcılar
+    </button>
+    <button class="nav-item" onclick="goPage('chat',this)">
+      <span class="nav-icon">💬</span> Chat Mod.
+    </button>
+  </nav>
+  <div class="sidebar-user">
+    <div class="user-avatar" id="sidebar-avatar">A</div>
+    <div class="user-info">
+      <div class="user-name" id="sidebar-name">Admin</div>
+      <div class="user-role">⭐ Süper Admin</div>
     </div>
-    <div class="pg">
+    <button class="logout-btn" onclick="doLogout()" title="Çıkış">⏻</button>
+  </div>
+</div>
 
-      <article class="pc rv">
-        <img class="pc-img" src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=600&q=75" alt="Çocuk yüzme kursu Ankara 3-6 yaş Morka" loading="lazy"/>
-        <div class="pc-b">
-          <span class="chip c-green">3 – 6 Yaş</span>
-          <h3>Yavru Balıklar</h3>
-          <p>3-6 yaş arası minikler için tasarlanmış özel programımızda su ile ilk tanışma oyun temelli aktivitelerle gerçekleşir. Sığ havuz bölümümüzde, ebeveyn eşliğinde nefes teknikleri, suya yüz sokma ve bağımsız yüzme adımları adım adım öğretilir. Amacımız yalnızca yüzme öğretmek değil; çocuğun suya olan güvenini ve sevgisini inşa etmektir.</p>
-          <div class="pc-tags"><span class="pt">Oyun Bazlı</span><span class="pt">Güvenli Ortam</span><span class="pt">Ebeveyn Eşliği</span></div>
+<!-- MAIN -->
+<div class="main">
+  <div class="topbar">
+    <div>
+      <div class="page-title" id="topbar-title">Dashboard</div>
+      <div class="page-subtitle" id="topbar-sub">Genel bakış ve istatistikler</div>
+    </div>
+    <div class="topbar-actions" id="topbar-actions"></div>
+  </div>
+
+  <div class="content">
+
+    <!-- DASHBOARD -->
+    <div class="page active" id="page-dashboard">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">📈</div>
+          <div class="stat-label">Halka Arz</div>
+          <div class="stat-value" id="stat-ipos">—</div>
+          <div class="stat-sub">Toplam kayıt</div>
         </div>
-      </article>
-
-      <article class="pc rv">
-        <img class="pc-img" src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=600&q=75" alt="Çocuk genç yüzme kursu Ankara 7-17 yaş" loading="lazy"/>
-        <div class="pc-b">
-          <span class="chip c-sky">7 – 17 Yaş</span>
-          <h3>Çocuk & Genç Kursu</h3>
-          <p>7-17 yaş grubuna yönelik programımızda kurbağalama, sırtüstü, kelebek ve serbest stil olmak üzere tüm yüzme stilleri düzenli ve sistematik biçimde öğretilir. Başlangıç seviyesinden ileri seviyeye kadar her adımda ilerleme takibi yapılır. Yarışmaya hazırlık ve ulusal federasyon sertifika programlarına katılım imkânı da sunulmaktadır.</p>
-          <div class="pc-tags"><span class="pt">Tüm Stiller</span><span class="pt">Yarışma Hazırlık</span><span class="pt">Sertifika</span></div>
+        <div class="stat-card blue">
+          <div class="stat-icon">🔬</div>
+          <div class="stat-label">Analiz</div>
+          <div class="stat-value" id="stat-analyses">—</div>
+          <div class="stat-sub">Toplam kayıt</div>
         </div>
-      </article>
-
-      <article class="pc rv">
-        <img class="pc-img" src="https://images.unsplash.com/photo-1617817357070-2090adeac7de?w=600&q=75" alt="Yetişkin yüzme kursu Ankara 18-70 yaş" loading="lazy"/>
-        <div class="pc-b">
-          <span class="chip c-gold">18 – 70 Yaş</span>
-          <h3>Yetişkin Yüzme</h3>
-          <p>Yüzmeye başlamak için hiçbir zaman geç değildir. 18-70 yaş arasındaki yetişkinlere yönelik programımız; sıfırdan başlayanlara temel su alışkanlığını kazandırırken, orta ve ileri düzeydeki yüzücülere teknik geliştirme fırsatı sunar. Esnek ders saatleri ile iş ve günlük hayatınıza uyum sağlayan bir takvim oluştururuz. Düzenli yüzme; kalp sağlığı, kas gelişimi ve stres azaltma açısından da büyük fayda sağlar.</p>
-          <div class="pc-tags"><span class="pt">Başlangıç → İleri</span><span class="pt">Fitness Yüzme</span><span class="pt">Esnek Saat</span></div>
+        <div class="stat-card green">
+          <div class="stat-icon">👥</div>
+          <div class="stat-label">Kullanıcı</div>
+          <div class="stat-value" id="stat-users">—</div>
+          <div class="stat-sub">Kayıtlı üye</div>
         </div>
-      </article>
-
-      <article class="pc rv">
-        <img class="pc-img" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=75" alt="Bireysel yüzme dersi Ankara birebir" loading="lazy"/>
-        <div class="pc-b">
-          <span class="chip c-coral">Tüm Yaşlar</span>
-          <h3>Bireysel (1-1) Ders</h3>
-          <p>Tüm yaş gruplarına sunulan birebir ders seçeneğimizde eğitmenimizin tüm dikkati yalnızca size odaklanır. Kendi hızınızda, kişisel ihtiyaçlarınıza ve öğrenme tarzınıza göre özel hazırlanmış müfredatla ilerlirsiniz. Su korkusu yaşayanlar, belirli bir stili geliştirmek isteyenler ya da grup ortamında kendini rahat hissedemeyenler için en etkili yüzme öğrenme yöntemidir.</p>
-          <div class="pc-tags"><span class="pt">Tam Odak</span><span class="pt">Esnek Program</span><span class="pt">Hızlı İlerleme</span></div>
+        <div class="stat-card yellow">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-label">Premium</div>
+          <div class="stat-value" id="stat-premium">—</div>
+          <div class="stat-sub">Aktif üye</div>
         </div>
-      </article>
+      </div>
 
-      <article class="pc dark rv">
-        <img class="pc-img" src="https://images.unsplash.com/photo-1617817357070-2090adeac7de?w=600&q=75" alt="Su korkusu programı Ankara aquafobi Berkay Hoca" loading="lazy"/>
-        <div class="pc-b">
-          <span class="chip c-sky">%100 Başarı</span>
-          <h3>Su Korkusu Programı</h3>
-          <p>Aquafobi çok yaygın ve tamamen aşılabilir bir durumdur. Kulübümüzün özel su korkusu programı; psikolojik hazırlık, nefes egzersizleri, sığ su alıştırmaları ve kademeli derinleşme aşamalarından oluşur. Programa katılan her öğrenci, sıfır baskılı ve aşamalı yaklaşım sayesinde korkusunu tamamen yenmiştir. Başarı oranımız %100'dür.</p>
-          <div class="pc-tags"><span class="pt">Uzman Ekip</span><span class="pt">8 Hafta</span><span class="pt">%100 Başarı</span></div>
+      <div class="table-card">
+        <div class="table-header">
+          <div class="table-title">🕒 Son Eklenen Halka Arzlar</div>
         </div>
-      </article>
+        <div id="dash-ipos-list"><div class="loading"><div class="spinner"></div> Yükleniyor...</div></div>
+      </div>
 
-      <article class="pc rv">
-        <img class="pc-img" src="https://images.unsplash.com/photo-1560090995-01632a28895b?w=600&q=75" alt="Sosyal anksiyete çocuk yüzme kursu Ankara" loading="lazy"/>
-        <div class="pc-b">
-          <span class="chip c-purple">Özel Program</span>
-          <h3>Sosyal Anksiyete & Yüzme</h3>
-          <p>Sosyal anksiyetesi olan çocuklar için havuz ortamı, doğru yönetildiğinde güçlü bir özgüven kaynağına dönüşebilir. Maksimum 6 kişilik küçük gruplarımız ve deneyimli eğitmenlerimizin sabırlı yaklaşımı sayesinde çocuklar hem yüzmeyi öğrenir hem de grup içinde kendini ifade etmeye başlar. Pek çok ailemiz, bu sürecin çocuklarının okul hayatına ve sosyal ilişkilerine de olumlu yansıdığını paylaşmaktadır.</p>
-          <div class="pc-tags"><span class="pt">Küçük Gruplar</span><span class="pt">Uzman Destek</span><span class="pt">Güvenli Ortam</span></div>
+      <div class="table-card">
+        <div class="table-header">
+          <div class="table-title">🔬 Son Analizler</div>
         </div>
-      </article>
+        <div id="dash-analyses-list"><div class="loading"><div class="spinner"></div> Yükleniyor...</div></div>
+      </div>
+    </div>
 
+    <!-- HALKA ARZLAR -->
+    <div class="page" id="page-ipos">
+      <div class="table-card">
+        <div class="table-header">
+          <div class="table-title">Tüm Halka Arzlar</div>
+          <div style="display:flex;gap:8px;align-items:center">
+            <input class="search-input" placeholder="🔍 Ara..." oninput="filterTable('ipos-table',this.value)">
+            <button class="btn btn-primary btn-sm" onclick="openIPOModal()">+ Yeni Ekle</button>
+          </div>
+        </div>
+        <div id="ipos-list"><div class="loading"><div class="spinner"></div></div></div>
+      </div>
+    </div>
+
+    <!-- ANALİZLER -->
+    <div class="page" id="page-analyses">
+      <div class="table-card">
+        <div class="table-header">
+          <div class="table-title">Tüm Analizler</div>
+          <div style="display:flex;gap:8px;align-items:center">
+            <input class="search-input" placeholder="🔍 Ara..." oninput="filterTable('analyses-table',this.value)">
+            <button class="btn btn-primary btn-sm" onclick="openAnalysisModal()">+ Yeni Ekle</button>
+          </div>
+        </div>
+        <div id="analyses-list"><div class="loading"><div class="spinner"></div></div></div>
+      </div>
+    </div>
+
+    <!-- HABERLER -->
+    <div class="page" id="page-news">
+      <div class="table-card">
+        <div class="table-header">
+          <div class="table-title">Haberler</div>
+          <button class="btn btn-primary btn-sm" onclick="openNewsModal()">+ Yeni Ekle</button>
+        </div>
+        <div id="news-list"><div class="loading"><div class="spinner"></div></div></div>
+      </div>
+    </div>
+
+    <!-- BİLDİRİMLER -->
+    <div class="page" id="page-notifications">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+        <div class="table-card">
+          <div class="table-header"><div class="table-title">📤 Bildirim Gönder</div></div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:14px">
+            <div class="form-group">
+              <label>Başlık</label>
+              <input id="notif-title" placeholder="Bildirim başlığı..." oninput="updateNotifPreview()">
+            </div>
+            <div class="form-group">
+              <label>Mesaj</label>
+              <textarea id="notif-msg" placeholder="Bildirim içeriği..." rows="3" oninput="updateNotifPreview()"></textarea>
+            </div>
+            <div class="form-group">
+              <label>Tür</label>
+              <select id="notif-type">
+                <option value="general">📢 Genel</option>
+                <option value="ipo">📈 Halka Arz</option>
+                <option value="analysis">🔬 Analiz</option>
+                <option value="signal">🚨 Sinyal</option>
+                <option value="news">📰 Haber</option>
+              </select>
+            </div>
+            <div class="notif-preview" id="notif-preview" style="display:none">
+              <div style="font-size:11px;color:var(--text3);margin-bottom:8px;text-transform:uppercase;letter-spacing:1px">Önizleme</div>
+              <div class="notif-preview-title" id="prev-title">—</div>
+              <div class="notif-preview-msg" id="prev-msg">—</div>
+            </div>
+            <button class="btn btn-primary" onclick="sendNotification()">🔔 Bildirimi Gönder</button>
+          </div>
+        </div>
+        <div class="table-card">
+          <div class="table-header"><div class="table-title">📋 Gönderilen Bildirimler</div></div>
+          <div id="notif-list"><div class="loading"><div class="spinner"></div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KULLANICILAR -->
+    <div class="page" id="page-users">
+      <div class="table-card">
+        <div class="table-header">
+          <div class="table-title">Kullanıcılar</div>
+          <input class="search-input" placeholder="🔍 İsim veya e-posta..." oninput="filterTable('users-table',this.value)">
+        </div>
+        <div id="users-list"><div class="loading"><div class="spinner"></div></div></div>
+      </div>
+    </div>
+
+    <!-- CHAT MOD -->
+    <div class="page" id="page-chat">
+      <div class="table-card">
+        <div class="table-header">
+          <div class="table-title">Chat Mesajları</div>
+          <select id="chat-room-filter" onchange="loadChatMessages()" style="background:var(--bg4);border:1px solid var(--border);border-radius:8px;padding:7px 12px;color:var(--text);font-size:13px;outline:none">
+            <option value="general">💬 Genel</option>
+            <option value="ipo">📈 Halka Arz</option>
+            <option value="stocks">📊 Hisse</option>
+            <option value="premium">⭐ Premium</option>
+          </select>
+        </div>
+        <div id="chat-list"><div class="loading"><div class="spinner"></div></div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- CONFIRM -->
+<div class="confirm-overlay" id="confirm-overlay">
+  <div class="confirm-box">
+    <div class="confirm-title" id="confirm-title">Emin misiniz?</div>
+    <div class="confirm-msg" id="confirm-msg">Bu işlem geri alınamaz.</div>
+    <div class="confirm-actions">
+      <button class="btn btn-ghost" onclick="closeConfirm()">İptal</button>
+      <button class="btn btn-danger" id="confirm-ok">Sil</button>
     </div>
   </div>
-</section>
+</div>
 
-<!-- SU KORKUSU -->
-<section id="su-korkusu" aria-labelledby="fear-h">
-  <div class="wrap">
-    <div class="fw">
-      <div class="fl">
-        <div class="sh">
-          <div class="ey"><span class="chip" style="background:rgba(14,165,233,.13);color:var(--sky);border:1px solid rgba(14,165,233,.25)">Özel Su Korkusu Programı</span></div>
-          <h2 id="fear-h" style="color:#fff">Su Korkusunu<br/><em>Birlikte Yenin</em></h2>
-          <p style="color:rgba(255,255,255,.45)">Su korkusu son derece yaygın ve doğru yöntemle tamamen aşılabilir bir durumdur. Programımıza katılan <strong style="color:var(--sky)">her öğrenci korkusunu tamamen yendi.</strong></p>
+<!-- IPO MODAL -->
+<div class="modal-overlay" id="ipo-modal">
+  <div class="modal">
+    <div class="modal-title">
+      <span id="ipo-modal-title">Halka Arz Ekle</span>
+      <button class="modal-close" onclick="closeModal('ipo-modal')">✕</button>
+    </div>
+    <input type="hidden" id="ipo-edit-id">
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Şirket Adı *</label>
+        <input id="ipo-companyName" placeholder="Örn: MOPAS A.Ş.">
+      </div>
+      <div class="form-group">
+        <label>Ticker *</label>
+        <input id="ipo-ticker" placeholder="Örn: MOPAS" style="text-transform:uppercase">
+      </div>
+      <div class="form-group">
+        <label>Sektör</label>
+        <input id="ipo-sector" placeholder="Örn: Teknoloji">
+      </div>
+      <div class="form-group">
+        <label>Risk Seviyesi</label>
+        <select id="ipo-riskLevel">
+          <option value="low">Düşük</option>
+          <option value="medium" selected>Orta</option>
+          <option value="high">Yüksek</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Min Fiyat (₺)</label>
+        <input type="number" id="ipo-priceMin" placeholder="0.00">
+      </div>
+      <div class="form-group">
+        <label>Max Fiyat (₺)</label>
+        <input type="number" id="ipo-priceMax" placeholder="0.00">
+      </div>
+      <div class="form-group">
+        <label>Lot Büyüklüğü</label>
+        <input type="number" id="ipo-lotSize" placeholder="1">
+      </div>
+      <div class="form-group">
+        <label>İhraç Büyüklüğü (₺)</label>
+        <input type="number" id="ipo-offerSize" placeholder="0">
+      </div>
+      <div class="form-group">
+        <label>Başlangıç Tarihi</label>
+        <input type="date" id="ipo-startDate">
+      </div>
+      <div class="form-group">
+        <label>Bitiş Tarihi</label>
+        <input type="date" id="ipo-endDate">
+      </div>
+      <div class="form-group">
+        <label>Durum</label>
+        <select id="ipo-status">
+          <option value="upcoming">Yaklaşan</option>
+          <option value="active" selected>Aktif</option>
+          <option value="past">Geçmiş</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Logo Rengi</label>
+        <input type="color" id="ipo-logoColor" value="#0066FF" style="height:42px;cursor:pointer">
+      </div>
+      <div class="form-group span2">
+        <label>Admin Yorumu</label>
+        <textarea id="ipo-adminComment" placeholder="Halka arz hakkında kısa yorum..."></textarea>
+      </div>
+      <div class="form-group span2">
+        <label>Strateji</label>
+        <textarea id="ipo-strategy" placeholder="Yatırım stratejisi..."></textarea>
+      </div>
+      <div class="form-group span2">
+        <label>Etiketler</label>
+        <div class="tags-input" id="ipo-tags">
+          <div class="tag-chip" data-tag="popular" onclick="toggleTag(this)">Popüler</div>
+          <div class="tag-chip" data-tag="risky" onclick="toggleTag(this)">Riskli</div>
+          <div class="tag-chip" data-tag="long_term" onclick="toggleTag(this)">Uzun Vade</div>
+          <div class="tag-chip" data-tag="new" onclick="toggleTag(this)">Yeni</div>
         </div>
-        <div class="berkay">
-          <div class="ba"><img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=200&q=80" alt="Berkay Hoca Morka Yüzme Eğitmeni"/></div>
+      </div>
+      <div class="form-group">
+        <div class="checkbox-group">
+          <input type="checkbox" id="ipo-isFeatured">
+          <label for="ipo-isFeatured">Öne Çıkan</label>
+        </div>
+      </div>
+      <div class="form-group">
+        <div class="checkbox-group">
+          <input type="checkbox" id="ipo-isPremium">
+          <label for="ipo-isPremium">Premium İçerik</label>
+        </div>
+      </div>
+    </div>
+    <div class="form-actions">
+      <button class="btn btn-ghost" onclick="closeModal('ipo-modal')">İptal</button>
+      <button class="btn btn-primary" onclick="saveIPO()">💾 Kaydet</button>
+    </div>
+  </div>
+</div>
+
+<!-- ANALİZ MODAL -->
+<div class="modal-overlay" id="analysis-modal">
+  <div class="modal">
+    <div class="modal-title">
+      <span id="analysis-modal-title">Analiz Ekle</span>
+      <button class="modal-close" onclick="closeModal('analysis-modal')">✕</button>
+    </div>
+    <input type="hidden" id="analysis-edit-id">
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Ticker *</label>
+        <input id="analysis-ticker" placeholder="THYAO" style="text-transform:uppercase">
+      </div>
+      <div class="form-group">
+        <label>Şirket Adı *</label>
+        <input id="analysis-companyName" placeholder="Türk Hava Yolları">
+      </div>
+      <div class="form-group">
+        <label>Sektör</label>
+        <input id="analysis-sector" placeholder="Havacılık">
+      </div>
+      <div class="form-group">
+        <label>Öneri</label>
+        <select id="analysis-recommendation">
+          <option value="buy">🟢 AL</option>
+          <option value="hold">🟡 TUT</option>
+          <option value="sell">🔴 SAT</option>
+          <option value="watch">🔵 İZLE</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Güncel Fiyat (₺)</label>
+        <input type="number" id="analysis-currentPrice" placeholder="0.00" step="0.01">
+      </div>
+      <div class="form-group">
+        <label>Hedef Fiyat (₺)</label>
+        <input type="number" id="analysis-targetPrice" placeholder="0.00" step="0.01">
+      </div>
+      <div class="form-group">
+        <label>Stop Loss (₺)</label>
+        <input type="number" id="analysis-stopLoss" placeholder="0.00" step="0.01">
+      </div>
+      <div class="form-group">
+        <label>Risk Seviyesi</label>
+        <select id="analysis-riskLevel">
+          <option value="low">Düşük</option>
+          <option value="medium" selected>Orta</option>
+          <option value="high">Yüksek</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Destek 1 (₺)</label>
+        <input type="number" id="analysis-support1" placeholder="0.00" step="0.01">
+      </div>
+      <div class="form-group">
+        <label>Direnç 1 (₺)</label>
+        <input type="number" id="analysis-resistance1" placeholder="0.00" step="0.01">
+      </div>
+      <div class="form-group">
+        <label>Günlük Değişim (%)</label>
+        <input type="number" id="analysis-dailyChangePercent" placeholder="0.00" step="0.01">
+      </div>
+      <div class="form-group">
+        <div class="checkbox-group" style="margin-top:28px">
+          <input type="checkbox" id="analysis-isPremium">
+          <label for="analysis-isPremium">Premium İçerik</label>
+        </div>
+      </div>
+      <div class="form-group span2">
+        <label>Analist Notu</label>
+        <textarea id="analysis-analystNote" placeholder="Kısa analist yorumu..."></textarea>
+      </div>
+      <div class="form-group span2">
+        <label>Teknik Not</label>
+        <textarea id="analysis-technicalNote" placeholder="Teknik analiz detayları..."></textarea>
+      </div>
+      <div class="form-group span2">
+        <label>Temel Not</label>
+        <textarea id="analysis-fundamentalNote" placeholder="Temel analiz detayları..."></textarea>
+      </div>
+    </div>
+    <div class="form-actions">
+      <button class="btn btn-ghost" onclick="closeModal('analysis-modal')">İptal</button>
+      <button class="btn btn-primary" onclick="saveAnalysis()">💾 Kaydet</button>
+    </div>
+  </div>
+</div>
+
+<!-- HABER MODAL -->
+<div class="modal-overlay" id="news-modal">
+  <div class="modal">
+    <div class="modal-title">
+      <span id="news-modal-title">Haber Ekle</span>
+      <button class="modal-close" onclick="closeModal('news-modal')">✕</button>
+    </div>
+    <input type="hidden" id="news-edit-id">
+    <div class="form-grid single">
+      <div class="form-group">
+        <label>Başlık *</label>
+        <input id="news-title" placeholder="Haber başlığı...">
+      </div>
+      <div class="form-group">
+        <label>Açıklama</label>
+        <textarea id="news-description" placeholder="Haber detayı..." rows="4"></textarea>
+      </div>
+      <div class="form-grid" style="grid-template-columns:1fr 1fr">
+        <div class="form-group">
+          <label>Etki</label>
+          <select id="news-impact">
+            <option value="positive">🟢 Pozitif</option>
+            <option value="neutral" selected>🟡 Nötr</option>
+            <option value="negative">🔴 Negatif</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Kategori</label>
+          <input id="news-category" placeholder="Örn: BIST, Ekonomi">
+        </div>
+      </div>
+      <div class="checkbox-group">
+        <input type="checkbox" id="news-isPremium">
+        <label for="news-isPremium">Premium İçerik</label>
+      </div>
+    </div>
+    <div class="form-actions">
+      <button class="btn btn-ghost" onclick="closeModal('news-modal')">İptal</button>
+      <button class="btn btn-primary" onclick="saveNews()">💾 Kaydet</button>
+    </div>
+  </div>
+</div>
+
+<!-- Firebase -->
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js';
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged }
+  from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js';
+import {
+  getFirestore, collection, doc, getDoc, getDocs, addDoc, updateDoc, deleteDoc,
+  query, orderBy, limit, where, serverTimestamp, Timestamp
+} from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js';
+
+// ── CONFIG — kendi Firebase config'inizi buraya yapıştırın ──
+const firebaseConfig = {
+  apiKey: "AIzaSyCvAnlnpJp3T-K0i8BqWo6pCkx160Uw1BM",
+  authDomain: "ipotrack.firebaseapp.com",
+  projectId: "ipotrack",
+  storageBucket: "ipotrack.firebasestorage.app",
+  messagingSenderId: "639543222812",
+  appId: "1:639543222812:web:ab41533ce3ac3c989c35d9",
+  measurementId: "G-C0GP2K3FSJ"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+// ── GLOBAL STATE ──
+let currentUser = null;
+
+// ── AUTH ──
+onAuthStateChanged(auth, async (user) => {
+  if (user) {
+    const profile = await getDoc(doc(db, 'users', user.uid));
+    if (!profile.exists() || !profile.data().isAdmin) {
+      await signOut(auth);
+      showError('Bu panel sadece adminlere açıktır.');
+      return;
+    }
+    currentUser = { ...user, ...profile.data() };
+    document.getElementById('login-screen').classList.add('hidden');
+    document.getElementById('sidebar-name').textContent = profile.data().displayName || user.email;
+    document.getElementById('sidebar-avatar').textContent = (profile.data().displayName || user.email)[0].toUpperCase();
+    loadDashboard();
+  } else {
+    document.getElementById('login-screen').classList.remove('hidden');
+  }
+});
+
+window.doLogin = async () => {
+  const email = document.getElementById('login-email').value.trim();
+  const pass = document.getElementById('login-password').value;
+  const err = document.getElementById('login-error');
+  err.style.display = 'none';
+  try {
+    await signInWithEmailAndPassword(auth, email, pass);
+  } catch (e) {
+    err.style.display = 'block';
+    err.textContent = 'E-posta veya şifre hatalı.';
+  }
+};
+
+window.doLogout = async () => {
+  await signOut(auth);
+};
+
+function showError(msg) {
+  const err = document.getElementById('login-error');
+  err.style.display = 'block';
+  err.textContent = msg;
+}
+
+// ── TOAST ──
+window.toast = (msg, type = 'success') => {
+  const el = document.getElementById('toast');
+  el.textContent = (type === 'success' ? '✅ ' : '❌ ') + msg;
+  el.className = `toast ${type} show`;
+  setTimeout(() => el.classList.remove('show'), 3000);
+};
+
+// ── CONFIRM ──
+let confirmCb = null;
+window.confirm = (title, msg, cb) => {
+  document.getElementById('confirm-title').textContent = title;
+  document.getElementById('confirm-msg').textContent = msg;
+  document.getElementById('confirm-overlay').classList.add('open');
+  document.getElementById('confirm-ok').onclick = () => { closeConfirm(); cb(); };
+  confirmCb = cb;
+};
+window.closeConfirm = () => document.getElementById('confirm-overlay').classList.remove('open');
+
+// ── NAVIGATION ──
+window.goPage = (name, btn) => {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  document.getElementById('page-' + name).classList.add('active');
+  btn.classList.add('active');
+
+  const titles = {
+    dashboard: ['Dashboard', 'Genel bakış ve istatistikler'],
+    ipos: ['Halka Arzlar', 'Tüm halka arz kayıtları'],
+    analyses: ['Analizler', 'Hisse analizleri'],
+    news: ['Haberler', 'Piyasa haberleri'],
+    notifications: ['Bildirimler', 'Push bildirim yönetimi'],
+    users: ['Kullanıcılar', 'Üye yönetimi'],
+    chat: ['Chat Moderasyon', 'Mesaj denetimi'],
+  };
+  document.getElementById('topbar-title').textContent = titles[name][0];
+  document.getElementById('topbar-sub').textContent = titles[name][1];
+
+  const loaders = {
+    ipos: loadIPOs, analyses: loadAnalyses, news: loadNews,
+    notifications: loadNotifications, users: loadUsers, chat: loadChatMessages,
+  };
+  if (loaders[name]) loaders[name]();
+};
+
+// ── HELPERS ──
+const fmtDate = (ts) => {
+  if (!ts) return '—';
+  const d = ts.toDate ? ts.toDate() : new Date(ts);
+  return d.toLocaleDateString('tr-TR');
+};
+
+window.filterTable = (tableId, q) => {
+  const rows = document.querySelectorAll(`#${tableId} tbody tr`);
+  rows.forEach(r => {
+    r.style.display = r.textContent.toLowerCase().includes(q.toLowerCase()) ? '' : 'none';
+  });
+};
+
+window.closeModal = (id) => document.getElementById(id).classList.remove('open');
+window.toggleTag = (el) => el.classList.toggle('selected');
+
+// ── DASHBOARD ──
+async function loadDashboard() {
+  const [ipos, analyses, users] = await Promise.all([
+    getDocs(collection(db, 'ipos')),
+    getDocs(collection(db, 'analyses')),
+    getDocs(collection(db, 'users')),
+  ]);
+
+  document.getElementById('stat-ipos').textContent = ipos.size;
+  document.getElementById('stat-analyses').textContent = analyses.size;
+  document.getElementById('stat-users').textContent = users.size;
+  const premium = users.docs.filter(d => d.data().isPremium).length;
+  document.getElementById('stat-premium').textContent = premium;
+
+  // Son IPO'lar
+  const ipoRows = ipos.docs.slice(0, 5).map(d => {
+    const data = d.data();
+    const statusBadge = { upcoming: 'badge-blue', active: 'badge-green', past: 'badge-accent' }[data.status] || '';
+    const statusLabel = { upcoming: 'Yaklaşan', active: 'Aktif', past: 'Geçmiş' }[data.status] || '';
+    return `<tr>
+      <td><strong>${data.companyName}</strong></td>
+      <td><span style="font-family:var(--mono);font-size:12px">${data.ticker}</span></td>
+      <td>₺${data.priceMin}–${data.priceMax}</td>
+      <td><span class="badge ${statusBadge}">${statusLabel}</span></td>
+      <td>${fmtDate(data.createdAt)}</td>
+    </tr>`;
+  }).join('');
+
+  document.getElementById('dash-ipos-list').innerHTML = `
+    <table id="dash-ipos-table">
+      <thead><tr><th>Şirket</th><th>Ticker</th><th>Fiyat</th><th>Durum</th><th>Tarih</th></tr></thead>
+      <tbody>${ipoRows || '<tr><td colspan="5"><div class="empty"><div class="empty-icon">📭</div><div class="empty-text">Kayıt yok</div></div></td></tr>'}</tbody>
+    </table>`;
+
+  // Son Analizler
+  const anRows = analyses.docs.slice(0, 5).map(d => {
+    const data = d.data();
+    const recMap = { buy: ['badge-green','AL'], hold: ['badge-yellow','TUT'], sell: ['badge-red','SAT'], watch: ['badge-blue','İZLE'] };
+    const [cls, lbl] = recMap[data.recommendation] || ['',''];
+    return `<tr>
+      <td><strong>${data.ticker}</strong></td>
+      <td>${data.companyName}</td>
+      <td>₺${data.currentPrice?.toFixed(2) || '—'}</td>
+      <td><span class="badge ${cls}">${lbl}</span></td>
+      <td>${fmtDate(data.createdAt)}</td>
+    </tr>`;
+  }).join('');
+
+  document.getElementById('dash-analyses-list').innerHTML = `
+    <table>
+      <thead><tr><th>Ticker</th><th>Şirket</th><th>Fiyat</th><th>Öneri</th><th>Tarih</th></tr></thead>
+      <tbody>${anRows || '<tr><td colspan="5"><div class="empty"><div class="empty-icon">📭</div></div></td></tr>'}</tbody>
+    </table>`;
+}
+
+// ── IPO ──
+async function loadIPOs() {
+  const snap = await getDocs(query(collection(db, 'ipos'), orderBy('createdAt', 'desc')));
+  const statusBadge = { upcoming: 'badge-blue', active: 'badge-green', past: 'badge-accent' };
+  const statusLabel = { upcoming: 'Yaklaşan', active: 'Aktif', past: 'Geçmiş' };
+
+  const rows = snap.docs.map(d => {
+    const data = d.data();
+    return `<tr>
+      <td><strong>${data.companyName}</strong>${data.isPremium ? ' <span class="badge badge-yellow" style="font-size:10px">PRE</span>':''}</td>
+      <td><span style="font-family:var(--mono);font-size:12px">${data.ticker}</span></td>
+      <td>${data.sector || '—'}</td>
+      <td>₺${data.priceMin}–${data.priceMax}</td>
+      <td><span class="badge ${statusBadge[data.status]||''}">${statusLabel[data.status]||''}</span></td>
+      <td>${fmtDate(data.startDate)} – ${fmtDate(data.endDate)}</td>
+      <td>
+        <div style="display:flex;gap:6px">
+          <button class="btn btn-ghost btn-sm" onclick='editIPO(${JSON.stringify({id:d.id,...data})})'>✏️</button>
+          <button class="btn btn-danger btn-sm" onclick="deleteDoc_('ipos','${d.id}','loadIPOs')">🗑</button>
+        </div>
+      </td>
+    </tr>`;
+  }).join('');
+
+  document.getElementById('ipos-list').innerHTML = `
+    <table id="ipos-table">
+      <thead><tr><th>Şirket</th><th>Ticker</th><th>Sektör</th><th>Fiyat</th><th>Durum</th><th>Tarihler</th><th>İşlem</th></tr></thead>
+      <tbody>${rows || '<tr><td colspan="7"><div class="empty"><div class="empty-icon">📭</div><div class="empty-text">Henüz halka arz yok</div></div></td></tr>'}</tbody>
+    </table>`;
+}
+
+window.openIPOModal = () => {
+  document.getElementById('ipo-modal-title').textContent = 'Halka Arz Ekle';
+  document.getElementById('ipo-edit-id').value = '';
+  ['companyName','ticker','sector','adminComment','strategy'].forEach(f => document.getElementById('ipo-'+f).value = '');
+  ['priceMin','priceMax','lotSize','offerSize'].forEach(f => document.getElementById('ipo-'+f).value = '');
+  document.getElementById('ipo-riskLevel').value = 'medium';
+  document.getElementById('ipo-status').value = 'active';
+  document.getElementById('ipo-logoColor').value = '#0066FF';
+  document.getElementById('ipo-isFeatured').checked = false;
+  document.getElementById('ipo-isPremium').checked = false;
+  document.querySelectorAll('#ipo-tags .tag-chip').forEach(t => t.classList.remove('selected'));
+  document.getElementById('ipo-modal').classList.add('open');
+};
+
+window.editIPO = (data) => {
+  document.getElementById('ipo-modal-title').textContent = 'Halka Arz Düzenle';
+  document.getElementById('ipo-edit-id').value = data.id;
+  document.getElementById('ipo-companyName').value = data.companyName || '';
+  document.getElementById('ipo-ticker').value = data.ticker || '';
+  document.getElementById('ipo-sector').value = data.sector || '';
+  document.getElementById('ipo-riskLevel').value = data.riskLevel || 'medium';
+  document.getElementById('ipo-priceMin').value = data.priceMin || '';
+  document.getElementById('ipo-priceMax').value = data.priceMax || '';
+  document.getElementById('ipo-lotSize').value = data.lotSize || '';
+  document.getElementById('ipo-offerSize').value = data.offerSize || '';
+  document.getElementById('ipo-status').value = data.status || 'active';
+  document.getElementById('ipo-logoColor').value = data.logoColor || '#0066FF';
+  document.getElementById('ipo-adminComment').value = data.adminComment || '';
+  document.getElementById('ipo-strategy').value = data.strategy || '';
+  document.getElementById('ipo-isFeatured').checked = !!data.isFeatured;
+  document.getElementById('ipo-isPremium').checked = !!data.isPremium;
+  const tags = data.tags || [];
+  document.querySelectorAll('#ipo-tags .tag-chip').forEach(t => {
+    t.classList.toggle('selected', tags.includes(t.dataset.tag));
+  });
+  if (data.startDate) {
+    const d = data.startDate.toDate ? data.startDate.toDate() : new Date(data.startDate);
+    document.getElementById('ipo-startDate').value = d.toISOString().split('T')[0];
+  }
+  if (data.endDate) {
+    const d = data.endDate.toDate ? data.endDate.toDate() : new Date(data.endDate);
+    document.getElementById('ipo-endDate').value = d.toISOString().split('T')[0];
+  }
+  document.getElementById('ipo-modal').classList.add('open');
+};
+
+window.saveIPO = async () => {
+  const id = document.getElementById('ipo-edit-id').value;
+  const tags = [...document.querySelectorAll('#ipo-tags .tag-chip.selected')].map(t => t.dataset.tag);
+  const startVal = document.getElementById('ipo-startDate').value;
+  const endVal = document.getElementById('ipo-endDate').value;
+
+  const data = {
+    companyName: document.getElementById('ipo-companyName').value.trim(),
+    ticker: document.getElementById('ipo-ticker').value.trim().toUpperCase(),
+    sector: document.getElementById('ipo-sector').value.trim(),
+    riskLevel: document.getElementById('ipo-riskLevel').value,
+    priceMin: parseFloat(document.getElementById('ipo-priceMin').value) || 0,
+    priceMax: parseFloat(document.getElementById('ipo-priceMax').value) || 0,
+    lotSize: parseInt(document.getElementById('ipo-lotSize').value) || 1,
+    offerSize: parseFloat(document.getElementById('ipo-offerSize').value) || 0,
+    status: document.getElementById('ipo-status').value,
+    logoColor: document.getElementById('ipo-logoColor').value,
+    adminComment: document.getElementById('ipo-adminComment').value.trim(),
+    strategy: document.getElementById('ipo-strategy').value.trim(),
+    isFeatured: document.getElementById('ipo-isFeatured').checked,
+    isPremium: document.getElementById('ipo-isPremium').checked,
+    tags,
+    startDate: startVal ? Timestamp.fromDate(new Date(startVal)) : null,
+    endDate: endVal ? Timestamp.fromDate(new Date(endVal)) : null,
+  };
+
+  if (!data.companyName || !data.ticker) { toast('Şirket adı ve ticker zorunlu!', 'error'); return; }
+
+  try {
+    if (id) {
+      await updateDoc(doc(db, 'ipos', id), data);
+      toast('Halka arz güncellendi!');
+    } else {
+      await addDoc(collection(db, 'ipos'), { ...data, createdAt: serverTimestamp() });
+      toast('Halka arz eklendi!');
+    }
+    closeModal('ipo-modal');
+    loadIPOs();
+  } catch (e) { toast('Hata: ' + e.message, 'error'); }
+};
+
+// ── ANALYSES ──
+async function loadAnalyses() {
+  const snap = await getDocs(query(collection(db, 'analyses'), orderBy('createdAt', 'desc')));
+  const recMap = { buy:['badge-green','AL'], hold:['badge-yellow','TUT'], sell:['badge-red','SAT'], watch:['badge-blue','İZLE'] };
+
+  const rows = snap.docs.map(d => {
+    const data = d.data();
+    const [cls, lbl] = recMap[data.recommendation] || ['',''];
+    const chg = data.dailyChangePercent || 0;
+    return `<tr>
+      <td><strong style="font-family:var(--mono)">${data.ticker}</strong></td>
+      <td>${data.companyName}${data.isPremium ? ' ⭐':''}</td>
+      <td>${data.sector || '—'}</td>
+      <td>₺${data.currentPrice?.toFixed(2)||'—'}</td>
+      <td style="color:${chg>=0?'var(--green)':'var(--red)'}">${chg>=0?'+':''}${chg.toFixed(2)}%</td>
+      <td><span class="badge ${cls}">${lbl}</span></td>
+      <td>${fmtDate(data.createdAt)}</td>
+      <td>
+        <div style="display:flex;gap:6px">
+          <button class="btn btn-ghost btn-sm" onclick='editAnalysis(${JSON.stringify({id:d.id,...data})})'>✏️</button>
+          <button class="btn btn-danger btn-sm" onclick="deleteDoc_('analyses','${d.id}','loadAnalyses')">🗑</button>
+        </div>
+      </td>
+    </tr>`;
+  }).join('');
+
+  document.getElementById('analyses-list').innerHTML = `
+    <table id="analyses-table">
+      <thead><tr><th>Ticker</th><th>Şirket</th><th>Sektör</th><th>Fiyat</th><th>Değişim</th><th>Öneri</th><th>Tarih</th><th>İşlem</th></tr></thead>
+      <tbody>${rows || '<tr><td colspan="8"><div class="empty"><div class="empty-icon">📭</div><div class="empty-text">Analiz yok</div></div></td></tr>'}</tbody>
+    </table>`;
+}
+
+window.openAnalysisModal = () => {
+  document.getElementById('analysis-modal-title').textContent = 'Analiz Ekle';
+  document.getElementById('analysis-edit-id').value = '';
+  ['ticker','companyName','sector','analystNote','technicalNote','fundamentalNote'].forEach(f => document.getElementById('analysis-'+f).value='');
+  ['currentPrice','targetPrice','stopLoss','support1','resistance1','dailyChangePercent'].forEach(f => document.getElementById('analysis-'+f).value='');
+  document.getElementById('analysis-recommendation').value = 'buy';
+  document.getElementById('analysis-riskLevel').value = 'medium';
+  document.getElementById('analysis-isPremium').checked = false;
+  document.getElementById('analysis-modal').classList.add('open');
+};
+
+window.editAnalysis = (data) => {
+  document.getElementById('analysis-modal-title').textContent = 'Analiz Düzenle';
+  document.getElementById('analysis-edit-id').value = data.id;
+  ['ticker','companyName','sector','analystNote','technicalNote','fundamentalNote'].forEach(f =>
+    document.getElementById('analysis-'+f).value = data[f] || '');
+  ['currentPrice','targetPrice','stopLoss','support1','resistance1','dailyChangePercent'].forEach(f =>
+    document.getElementById('analysis-'+f).value = data[f] || '');
+  document.getElementById('analysis-recommendation').value = data.recommendation || 'buy';
+  document.getElementById('analysis-riskLevel').value = data.riskLevel || 'medium';
+  document.getElementById('analysis-isPremium').checked = !!data.isPremium;
+  document.getElementById('analysis-modal').classList.add('open');
+};
+
+window.saveAnalysis = async () => {
+  const id = document.getElementById('analysis-edit-id').value;
+  const data = {
+    ticker: document.getElementById('analysis-ticker').value.trim().toUpperCase(),
+    companyName: document.getElementById('analysis-companyName').value.trim(),
+    sector: document.getElementById('analysis-sector').value.trim(),
+    recommendation: document.getElementById('analysis-recommendation').value,
+    riskLevel: document.getElementById('analysis-riskLevel').value,
+    currentPrice: parseFloat(document.getElementById('analysis-currentPrice').value) || 0,
+    targetPrice: parseFloat(document.getElementById('analysis-targetPrice').value) || null,
+    stopLoss: parseFloat(document.getElementById('analysis-stopLoss').value) || null,
+    support1: parseFloat(document.getElementById('analysis-support1').value) || 0,
+    resistance1: parseFloat(document.getElementById('analysis-resistance1').value) || 0,
+    dailyChangePercent: parseFloat(document.getElementById('analysis-dailyChangePercent').value) || 0,
+    dailyChange: 0,
+    analystNote: document.getElementById('analysis-analystNote').value.trim(),
+    technicalNote: document.getElementById('analysis-technicalNote').value.trim(),
+    fundamentalNote: document.getElementById('analysis-fundamentalNote').value.trim(),
+    isPremium: document.getElementById('analysis-isPremium').checked,
+  };
+
+  if (!data.ticker || !data.companyName) { toast('Ticker ve şirket adı zorunlu!', 'error'); return; }
+
+  try {
+    if (id) {
+      await updateDoc(doc(db, 'analyses', id), data);
+      toast('Analiz güncellendi!');
+    } else {
+      await addDoc(collection(db, 'analyses'), { ...data, createdAt: serverTimestamp() });
+      toast('Analiz eklendi!');
+    }
+    closeModal('analysis-modal');
+    loadAnalyses();
+  } catch (e) { toast('Hata: ' + e.message, 'error'); }
+};
+
+// ── NEWS ──
+async function loadNews() {
+  const snap = await getDocs(query(collection(db, 'news'), orderBy('createdAt', 'desc')));
+  const impactMap = { positive:'badge-green', negative:'badge-red', neutral:'badge-yellow' };
+  const impactLabel = { positive:'Pozitif', negative:'Negatif', neutral:'Nötr' };
+
+  const rows = snap.docs.map(d => {
+    const data = d.data();
+    return `<tr>
+      <td style="max-width:300px">${data.title}</td>
+      <td><span class="badge ${impactMap[data.impact]||''}">${impactLabel[data.impact]||''}</span></td>
+      <td>${data.category || '—'}</td>
+      <td>${data.isPremium ? '⭐ Evet' : '—'}</td>
+      <td>${fmtDate(data.createdAt)}</td>
+      <td>
+        <div style="display:flex;gap:6px">
+          <button class="btn btn-ghost btn-sm" onclick='editNews(${JSON.stringify({id:d.id,...data})})'>✏️</button>
+          <button class="btn btn-danger btn-sm" onclick="deleteDoc_('news','${d.id}','loadNews')">🗑</button>
+        </div>
+      </td>
+    </tr>`;
+  }).join('');
+
+  document.getElementById('news-list').innerHTML = `
+    <table>
+      <thead><tr><th>Başlık</th><th>Etki</th><th>Kategori</th><th>Premium</th><th>Tarih</th><th>İşlem</th></tr></thead>
+      <tbody>${rows || '<tr><td colspan="6"><div class="empty"><div class="empty-icon">📭</div><div class="empty-text">Haber yok</div></div></td></tr>'}</tbody>
+    </table>`;
+}
+
+window.openNewsModal = () => {
+  document.getElementById('news-modal-title').textContent = 'Haber Ekle';
+  document.getElementById('news-edit-id').value = '';
+  ['title','description','category'].forEach(f => document.getElementById('news-'+f).value='');
+  document.getElementById('news-impact').value = 'neutral';
+  document.getElementById('news-isPremium').checked = false;
+  document.getElementById('news-modal').classList.add('open');
+};
+
+window.editNews = (data) => {
+  document.getElementById('news-modal-title').textContent = 'Haber Düzenle';
+  document.getElementById('news-edit-id').value = data.id;
+  ['title','description','category'].forEach(f => document.getElementById('news-'+f).value = data[f]||'');
+  document.getElementById('news-impact').value = data.impact || 'neutral';
+  document.getElementById('news-isPremium').checked = !!data.isPremium;
+  document.getElementById('news-modal').classList.add('open');
+};
+
+window.saveNews = async () => {
+  const id = document.getElementById('news-edit-id').value;
+  const data = {
+    title: document.getElementById('news-title').value.trim(),
+    description: document.getElementById('news-description').value.trim(),
+    impact: document.getElementById('news-impact').value,
+    category: document.getElementById('news-category').value.trim(),
+    isPremium: document.getElementById('news-isPremium').checked,
+  };
+  if (!data.title) { toast('Başlık zorunlu!', 'error'); return; }
+  try {
+    if (id) {
+      await updateDoc(doc(db, 'news', id), data);
+      toast('Haber güncellendi!');
+    } else {
+      await addDoc(collection(db, 'news'), { ...data, createdAt: serverTimestamp() });
+      toast('Haber eklendi!');
+    }
+    closeModal('news-modal');
+    loadNews();
+  } catch (e) { toast('Hata: ' + e.message, 'error'); }
+};
+
+// ── NOTIFICATIONS ──
+window.updateNotifPreview = () => {
+  const t = document.getElementById('notif-title').value;
+  const m = document.getElementById('notif-msg').value;
+  const prev = document.getElementById('notif-preview');
+  if (t || m) {
+    prev.style.display = 'block';
+    document.getElementById('prev-title').textContent = t || '—';
+    document.getElementById('prev-msg').textContent = m || '—';
+  } else {
+    prev.style.display = 'none';
+  }
+};
+
+window.sendNotification = async () => {
+  const title = document.getElementById('notif-title').value.trim();
+  const message = document.getElementById('notif-msg').value.trim();
+  const type = document.getElementById('notif-type').value;
+  if (!title || !message) { toast('Başlık ve mesaj zorunlu!', 'error'); return; }
+  try {
+    await addDoc(collection(db, 'notifications'), { title, message, type, createdAt: serverTimestamp() });
+    toast('Bildirim gönderildi!');
+    document.getElementById('notif-title').value = '';
+    document.getElementById('notif-msg').value = '';
+    document.getElementById('notif-preview').style.display = 'none';
+    loadNotifications();
+  } catch (e) { toast('Hata: ' + e.message, 'error'); }
+};
+
+async function loadNotifications() {
+  const snap = await getDocs(query(collection(db, 'notifications'), orderBy('createdAt', 'desc'), limit(20)));
+  const typeIcon = { general:'📢', ipo:'📈', analysis:'🔬', signal:'🚨', news:'📰' };
+  const rows = snap.docs.map(d => {
+    const data = d.data();
+    return `<div style="padding:14px 20px;border-bottom:1px solid var(--border)">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px">
+        <span>${typeIcon[data.type]||'📢'}</span>
+        <strong style="font-size:13px">${data.title}</strong>
+        <span style="font-size:11px;color:var(--text3);margin-left:auto">${fmtDate(data.createdAt)}</span>
+        <button class="btn btn-danger btn-sm" onclick="deleteDoc_('notifications','${d.id}','loadNotifications')">🗑</button>
+      </div>
+      <div style="font-size:12px;color:var(--text2)">${data.message}</div>
+    </div>`;
+  }).join('');
+  document.getElementById('notif-list').innerHTML = rows ||
+    '<div class="empty"><div class="empty-icon">🔔</div><div class="empty-text">Bildirim yok</div></div>';
+}
+
+// ── USERS ──
+async function loadUsers() {
+  const snap = await getDocs(query(collection(db, 'users'), orderBy('createdAt', 'desc')));
+  const rows = snap.docs.map(d => {
+    const data = d.data();
+    return `<tr>
+      <td>
+        <div style="display:flex;align-items:center;gap:10px">
+          <div style="width:32px;height:32px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;color:#000;font-size:12px;flex-shrink:0">
+            ${(data.displayName||data.email||'?')[0].toUpperCase()}
+          </div>
           <div>
-            <div class="bn">Berkay Hoca</div>
-            <div class="bt">Yüzme Eğitmeni · Su Korkusu Uzmanı</div>
-            <div class="bc">TSSF Lisanslı · Cankurtaran · Dalgıç Eğitmeni · 15 Yıl</div>
+            <div style="font-size:13px;font-weight:600">${data.displayName||'—'}</div>
+            <div style="font-size:11px;color:var(--text3)">${data.email||''}</div>
           </div>
         </div>
-        <div class="steps">
-          <div class="step"><span class="sn">01</span><div><h4>Birebir Değerlendirme</h4><p>Korku düzeyi analiz edilir, tamamen kişiye özel program oluşturulur.</p></div></div>
-          <div class="step"><span class="sn">02</span><div><h4>Nefes & Rahatlama</h4><p>Havuz dışında psikolojik hazırlık; korku tepkisini yönetme egzersizleri.</p></div></div>
-          <div class="step"><span class="sn">03</span><div><h4>Sığ Suda Aşamalı Geçiş</h4><p>Sıfır baskı, sıfır acele. Kendi hızınızda, eğitmeniniz eşliğinde adım adım ilerleyirsiniz.</p></div></div>
-          <div class="step"><span class="sn">04</span><div><h4>Bağımsız Yüzme</h4><p>Korkuyu aştıktan sonra normal yüzme programına sorunsuz geçiş.</p></div></div>
+      </td>
+      <td><span class="badge badge-accent">${data.badge||'Yeni Üye'}</span></td>
+      <td>${data.isPremium ? '<span class="badge badge-yellow">⭐ Premium</span>' : '<span class="badge" style="background:var(--bg4);color:var(--text3)">Ücretsiz</span>'}</td>
+      <td>${data.isAdmin ? '<span class="badge badge-red">👑 Admin</span>' : '—'}</td>
+      <td>${data.isMuted ? '<span class="badge badge-red">🔇 Susturulmuş</span>' : '<span style="color:var(--green)">✓ Aktif</span>'}</td>
+      <td>${fmtDate(data.createdAt)}</td>
+      <td>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          ${data.isPremium
+            ? `<button class="btn btn-danger btn-sm" onclick="togglePremium('${d.id}',false)">Premium Al</button>`
+            : `<button class="btn btn-success btn-sm" onclick="togglePremium('${d.id}',true)">Premium Ver</button>`}
+          ${data.isMuted
+            ? `<button class="btn btn-success btn-sm" onclick="toggleMute('${d.id}',false)">Aç</button>`
+            : `<button class="btn btn-danger btn-sm" onclick="toggleMute('${d.id}',true)">Sustur</button>`}
         </div>
-      </div>
-      <div class="fr">
-        <img class="fi" src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=700&q=80" alt="Su korkusu programı Ankara Morka Yüzme" loading="lazy"/>
-        <div class="fm-grid">
-          <div class="fm"><div class="n" style="color:var(--green)">%100</div><div class="l">Başarı Oranı</div></div>
-          <div class="fm"><div class="n">8</div><div class="l">Haftalık Program</div></div>
-          <div class="fm"><div class="n">200+</div><div class="l">Başarı Hikayesi</div></div>
-          <div class="fm"><div class="n">1-1</div><div class="l">Birebir Destek</div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+      </td>
+    </tr>`;
+  }).join('');
 
-<!-- GOOGLE YORUMLAR -->
-<section id="yorumlar" aria-labelledby="reviews-h">
-  <div class="wrap">
-    <div class="rh">
-      <div class="sh" style="margin-bottom:0">
-        <div class="ey"><span class="chip c-gold">⭐ Gerçek Öğrenci Yorumları</span></div>
-        <h2 id="reviews-h">500+ Öğrencinin <em>Deneyimi</em></h2>
-      </div>
-      <div class="gscore">
-        <div class="glogo"><span class="gb">G</span><span class="gr">o</span><span class="gy">o</span><span class="gb">g</span><span class="gg">l</span><span class="gr">e</span></div>
-        <div>
-          <div class="sn2">5.0</div>
-          <div class="sstars">★★★★★</div>
-          <div class="scnt">124 değerlendirme</div>
-        </div>
-      </div>
-    </div>
-    <div class="rg">
-
-      <article class="rc rv" itemscope itemtype="https://schema.org/Review">
-        <div class="rav">
-          <div class="ravatar a1">A</div>
-          <div><div class="rname" itemprop="author">Ayşe Kılıç</div><div class="rdate">2 hafta önce · Çankaya</div></div>
-        </div>
-        <div class="rstars">★★★★★</div>
-        <p class="rtxt" itemprop="reviewBody">45 yaşındayım ve hayatım boyunca su korkusuyla yaşadım. Berkay Hoca'nın sabrı ve yöntemi sayesinde 6. haftada havuzun derin kısmında yüzüyordum. Hiç baskı yapmadan, adım adım ilerletmesi inanılmazdı. Başka bir yerde bu kadar anlayışlı bir eğitmen bulamazsınız.</p>
-        <span class="rtag tg-fear">Su Korkusu Programı</span>
-      </article>
-
-      <article class="rc rv" itemscope itemtype="https://schema.org/Review">
-        <div class="rav">
-          <div class="ravatar a2">M</div>
-          <div><div class="rname" itemprop="author">Merve Aydın</div><div class="rdate">1 ay önce · Yenimahalle</div></div>
-        </div>
-        <div class="rstars">★★★★★</div>
-        <p class="rtxt" itemprop="reviewBody">Oğlumun sosyal anksiyetesi tanılanmıştı, yabancılarla aynı ortamda olmaktan çok korkuyordu. Berkay Hoca ve Selin Hanım'ın küçük grup ortamı sayesinde hem yüzmeyi öğrendi hem de çocuklarla arkadaşlık kurmayı. Artık her sabah "hoca ne zaman" diye soruyor!</p>
-        <span class="rtag tg-social">Sosyal Anksiyete Programı</span>
-      </article>
-
-      <article class="rc rv" itemscope itemtype="https://schema.org/Review">
-        <div class="rav">
-          <div class="ravatar a3">E</div>
-          <div><div class="rname" itemprop="author">Emre Şahin</div><div class="rdate">3 hafta önce · Keçiören</div></div>
-        </div>
-        <div class="rstars">★★★★★</div>
-        <p class="rtxt" itemprop="reviewBody">5 yaşındaki kızımı Morka'ya kaydettirdim. İlk gün ağlayarak çıktı, 4. haftada "baba ben şimdi balığım" dedi. Berkay Hoca'nın çocuklarla kurduğu bağ gerçekten farklı. Ankara'da bu kalitede yüzme kursu bulmak çok zor.</p>
-        <span class="rtag tg-child">Çocuk Programı</span>
-      </article>
-
-      <article class="rc rv" itemscope itemtype="https://schema.org/Review">
-        <div class="rav">
-          <div class="ravatar a4">H</div>
-          <div><div class="rname" itemprop="author">Haluk Demirtaş</div><div class="rdate">6 gün önce · Etimesgut</div></div>
-        </div>
-        <div class="rstars">★★★★★</div>
-        <p class="rtxt" itemprop="reviewBody">52 yaşında ve yüzmeyi hiç bilmiyordum, üstüne su korkum da vardı. Berkay Hoca ilk seansta beni yargılamadan dinledi, korkumun kökenini anladı. 8 haftanın sonunda tek başıma yüzdüm. Hayatımın en önemli kazanımlarından biri oldu.</p>
-        <span class="rtag tg-fear">Su Korkusu Programı</span>
-      </article>
-
-      <article class="rc rv" itemscope itemtype="https://schema.org/Review">
-        <div class="rav">
-          <div class="ravatar a5">Z</div>
-          <div><div class="rname" itemprop="author">Zeynep Karaca</div><div class="rdate">2 ay önce · Çankaya</div></div>
-        </div>
-        <div class="rstars">★★★★★</div>
-        <p class="rtxt" itemprop="reviewBody">Kızım 8 yaşında ve sosyal anksiyetesi var. Terapistimiz de sporla sosyalleşmeyi önerdi. Morka'nın küçük grupları ve Berkay Hoca'nın sabırlı yaklaşımı sayesinde kızım hem yüzmeyi öğrendi hem de ilk kez kendi isteğiyle bir gruba girdi.</p>
-        <span class="rtag tg-social">Sosyal Anksiyete Programı</span>
-      </article>
-
-      <article class="rc rv" itemscope itemtype="https://schema.org/Review">
-        <div class="rav">
-          <div class="ravatar a6">K</div>
-          <div><div class="rname" itemprop="author">Kemal Arslan</div><div class="rdate">5 gün önce · Mamak</div></div>
-        </div>
-        <div class="rstars">★★★★★</div>
-        <p class="rtxt" itemprop="reviewBody">35 yaşında hiç yüzme bilmiyordum. Ankara'da araştırdım, Morka'yı seçtim. Berkay Hoca ve ekibi son derece profesyonel. 10 ders sonunda serbest stil yapıyorum. Ankara'daki en iyi yüzme kursu kesinlikle budur.</p>
-        <span class="rtag tg-adult">Yetişkin Programı</span>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-
-
-<!-- GALERİ -->
-<section id="galeri" style="padding-bottom:0;background:var(--white)">
-  <div class="wrap">
-    <div class="sh c">
-      <div class="ey"><span class="chip c-sky">Kulüpten Kareler</span></div>
-      <h2>Morka'da <em>Bir Gün</em></h2>
-    </div>
-    <div class="gmos">
-      <div class="gi"><img src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=900&q=85" alt="Morka Yüzme Kulübü havuz Ankara" loading="lazy"/></div>
-      <div class="gi"><img src="https://images.unsplash.com/photo-1560090995-01632a28895b?w=500&q=75" alt="Çocuk yüzme dersi Morka Ankara" loading="lazy"/></div>
-      <div class="gi"><img src="https://images.unsplash.com/photo-1560090995-01632a28895b?w=500&q=75" alt="Yüzme tekniği eğitimi Ankara" loading="lazy"/></div>
-      <div class="gi"><img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=500&q=75" alt="Yetişkin yüzme kursu Ankara Morka" loading="lazy"/></div>
-      <div class="gi"><img src="https://images.unsplash.com/photo-1617817357070-2090adeac7de?w=500&q=75" alt="Bireysel yüzme dersi Berkay Hoca" loading="lazy"/></div>
-    </div>
-  </div>
-</section>
-
-
-<!-- VİDEO & BLOG -->
-<section id="blog" style="background:var(--ink2)">
-  <div class="wrap">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start">
-
-      <!-- Video -->
-      <div class="rv-l">
-        <div class="sh">
-          <div class="ey"><span class="chip" style="background:rgba(14,165,233,.13);color:var(--sky);border:1px solid rgba(14,165,233,.25)">Tanıtım Videosu</span></div>
-          <h2 style="color:#fff">Morka'yı <em>Yakından Tanıyın</em></h2>
-          <p style="color:rgba(255,255,255,.45)">Havuzumuz, eğitmenlerimiz ve öğrencilerimizin deneyimleri hakkında her şeyi görün.</p>
-        </div>
-        <div style="border-radius:16px;overflow:hidden;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;cursor:pointer;transition:border-color .2s" onmouseover="this.style.borderColor='var(--sky)'" onmouseout="this.style.borderColor='rgba(255,255,255,.08)'">
-          <div style="width:64px;height:64px;border-radius:50%;background:var(--sky);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 28px rgba(14,165,233,.4)">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
-          </div>
-          <p style="color:rgba(255,255,255,.4);font-size:.85rem">YouTube tanıtım videosunu buraya ekleyin</p>
-          <p style="color:rgba(255,255,255,.2);font-size:.72rem">iframe src="https://www.youtube.com/embed/VIDEO_ID"</p>
-        </div>
-      </div>
-
-      <!-- Blog -->
-      <div class="rv-r">
-        <div class="sh">
-          <div class="ey"><span class="chip" style="background:rgba(14,165,233,.13);color:var(--sky);border:1px solid rgba(14,165,233,.25)">Faydalı Yazılar</span></div>
-          <h2 style="color:#fff">Yüzme Hakkında <em>Her Şey</em></h2>
-          <p style="color:rgba(255,255,255,.45)">SEO güçlendiren içeriklerimizle yüzme ve sağlık hakkında bilgi edinin.</p>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:.85rem">
-
-          <a href="#" style="display:flex;gap:1rem;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:1.1rem;transition:border-color .2s,background .2s" onmouseover="this.style.borderColor='var(--sky)';this.style.background='rgba(14,165,233,.06)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)';this.style.background='rgba(255,255,255,.04)'">
-            <div style="font-size:1.5rem;flex-shrink:0">🌊</div>
-            <div>
-              <div style="font-size:.88rem;font-weight:700;color:#fff;margin-bottom:3px">Ankara'da Yüzme Kursu Nerede Öğrenilir?</div>
-              
-            </div>
-          </a>
-
-          <a href="#" style="display:flex;gap:1rem;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:1.1rem;transition:border-color .2s,background .2s" onmouseover="this.style.borderColor='var(--sky)';this.style.background='rgba(14,165,233,.06)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)';this.style.background='rgba(255,255,255,.04)'">
-            <div style="font-size:1.5rem;flex-shrink:0">😰</div>
-            <div>
-              <div style="font-size:.88rem;font-weight:700;color:#fff;margin-bottom:3px">Su Korkusu (Aquafobi) Nasıl Geçer?</div>
-              
-            </div>
-          </a>
-
-          <a href="#" style="display:flex;gap:1rem;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:1.1rem;transition:border-color .2s,background .2s" onmouseover="this.style.borderColor='var(--sky)';this.style.background='rgba(14,165,233,.06)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)';this.style.background='rgba(255,255,255,.04)'">
-            <div style="font-size:1.5rem;flex-shrink:0">👶</div>
-            <div>
-              <div style="font-size:.88rem;font-weight:700;color:#fff;margin-bottom:3px">Çocuklar Kaç Yaşında Yüzme Öğrenmeli?</div>
-              
-            </div>
-          </a>
-
-          <a href="#" style="display:flex;gap:1rem;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:1.1rem;transition:border-color .2s,background .2s" onmouseover="this.style.borderColor='var(--sky)';this.style.background='rgba(14,165,233,.06)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)';this.style.background='rgba(255,255,255,.04)'">
-            <div style="font-size:1.5rem;flex-shrink:0">💙</div>
-            <div>
-              <div style="font-size:.88rem;font-weight:700;color:#fff;margin-bottom:3px">Sosyal Anksiyeteli Çocuklar İçin Yüzme</div>
-              
-            </div>
-          </a>
-
-          <a href="#" style="display:flex;gap:1rem;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:1.1rem;transition:border-color .2s,background .2s" onmouseover="this.style.borderColor='var(--sky)';this.style.background='rgba(14,165,233,.06)'" onmouseout="this.style.borderColor='rgba(255,255,255,.07)';this.style.background='rgba(255,255,255,.04)'">
-            <div style="font-size:1.5rem;flex-shrink:0">🏊</div>
-            <div>
-              <div style="font-size:.88rem;font-weight:700;color:#fff;margin-bottom:3px">Yetişkinler İçin Yüzmenin 10 Faydası</div>
-              
-            </div>
-          </a>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- NEDEN BİZ -->
-<section id="neden-biz">
-  <div class="wrap">
-    <div class="wg">
-      <div>
-        <div class="sh">
-          <div class="ey"><span class="chip c-sky">Neden Morka?</span></div>
-          <h2>Ankara'nın <em>Fark Yaratan</em> Yüzme Kulübü</h2>
-          <p>Yüzme öğretmek yalnızca teknik değil, güven inşa etmektir. Bunu en iyi biz yapıyoruz.</p>
-        </div>
-        <div class="wfs">
-          <div class="wf rv-l"><div class="wfi">🏆</div><div class="wft"><h4>%100 Başarı Garantisi</h4><p>Programımıza katılan her öğrenci hedefe ulaşmıştır.</p></div></div>
-          <div class="wf rv-l"><div class="wfi">👥</div><div class="wft"><h4>Maks. 6 Kişilik Gruplar</h4><p>Küçük gruplar sayesinde her öğrenciye birebir ilgi ve özel ortam sağlanır.</p></div></div>
-          <div class="wf rv-l"><div class="wfi">🕐</div><div class="wft"><h4>Esnek Ders Saatleri</h4><p>Her gün sabah 09:00'dan akşam 22:00'ye, haftanın 7 günü kesintisiz ders imkânı.</p></div></div>
-          <div class="wf rv-l"><div class="wfi">💙</div><div class="wft"><h4>Sosyal Anksiyete Desteği</h4><p>Özel eğitimli eğitmenlerimiz sosyal anksiyetesi olan çocuklara özel yaklaşım uygular.</p></div></div>
-          <div class="wf rv-l"><div class="wfi">📋</div><div class="wft"><h4>İlerleme Takibi & Sertifika</h4><p>Her öğrenci için ilerleme raporu ve yüzme bitirme sertifikası programı.</p></div></div>
-        </div>
-      </div>
-      <div class="wvis rv-r">
-        <img class="wimg" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=700&q=80" alt="Morka Yüzme Kulübü güvenli profesyonel havuz Ankara" loading="lazy"/>
-        <div class="wov">
-          <h3>Güvenli & Profesyonel Ortam</h3>
-          <p>Isıtmalı, hijyenik havuz ve uzman eğitmen kadrosu.</p>
-          <div class="cl">
-            <div class="ci">Isıtmalı ve hijyenik havuz ortamı</div>
-            <div class="ci">Deneme dersi imkânı</div>
-            <div class="ci">Düzenli ilerleme takibi ve raporlama</div>
-            <div class="ci">Ankara'nın tüm semtlerine kolay ulaşım</div>
-            <div class="ci">Güvenli soyunma ve duş imkânları</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section id="sss">
-  <div class="wrap">
-    <div class="fl2">
-      <div class="fsb">
-        <div class="ey" style="margin-bottom:.7rem"><span class="chip c-sky">S.S.S.</span></div>
-        <h2 class="fsb">Sıkça<br/>Sorulan<br/>Sorular</h2>
-        <p>Aklınızdaki soruların yanıtları burada. Daha fazlası için bize yazın.</p>
-        <a href="#iletisim" class="btn btn-dark" style="margin-top:1.5rem;display:inline-flex">Bize Sorun →</a>
-      </div>
-      <div class="flist" itemscope itemtype="https://schema.org/FAQPage">
-
-        <div class="fi2" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="fq" onclick="faqT(this)"><span itemprop="name">Ankara'da en iyi yüzme kursu hangisi?</span><span class="fa2">▼</span></div>
-          <div class="fans" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Morka Yüzme Kulübü, Ankara'nın %100 başarı garantili yüzme kuruluşudur. Deneyimli ve sertifikalı eğitmen kadromuzla 3-70 yaş arası herkese özel program sunulmaktadır. Google'da 124 yorumda tam 5.0 puan alan Ankara'nın en güvenilir yüzme kulübüdür.</p></div>
-        </div>
-
-        <div class="fi2" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="fq" onclick="faqT(this)"><span itemprop="name">Su korkusu olan biri Ankara'da yüzme öğrenebilir mi?</span><span class="fa2">▼</span></div>
-          <div class="fans" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Kesinlikle evet. Kulübümüzün özel aquafobi programına katılan 200'den fazla öğrencinin tamamı başarıyla korkusunu yenmiştir. Başarı oranımız %100'dür. 8 haftalık birebir program ile sıfır baskı, tamamen kişiye özel hızda ilerliyoruz.</p></div>
-        </div>
-
-        <div class="fi2" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="fq" onclick="faqT(this)"><span itemprop="name">Sosyal anksiyetesi olan çocuklar için yüzme uygun mu?</span><span class="fa2">▼</span></div>
-          <div class="fans" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Evet. Morka'nın maksimum 6 kişilik küçük grupları ve güvenli havuz ortamı, sosyal anksiyetesi olan çocuklar için ideal bir başlangıç noktasıdır. Uzman eğitmenlerimiz özel yaklaşım uygular. Çocukların hem yüzme öğrendiğini hem de sosyal açıdan geliştiğini gözlemliyoruz.</p></div>
-        </div>
-
-        <div class="fi2" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="fq" onclick="faqT(this)"><span itemprop="name">Ankara'da yüzme kursu fiyatları ne kadar?</span><span class="fa2">▼</span></div>
-          <div class="fans" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Fiyatlar programa ve ders sayısına göre değişmektedir. Deneme dersi talebinde bulunabilirsiniz. Güncel fiyat için WhatsApp veya telefon ile iletişime geçebilirsiniz.</p></div>
-        </div>
-
-        <div class="fi2" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="fq" onclick="faqT(this)"><span itemprop="name">Kaç yaşında yüzme kursu başlanabilir?</span><span class="fa2">▼</span></div>
-          <div class="fans" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">3 yaşından itibaren derslerimiz mevcuttur. Üst yaş sınırı yoktur; 70 yaşında da yüzme öğrenmek mümkün ve çok faydalıdır. Her yaşa özel program uyguluyoruz.</p></div>
-        </div>
-
-        <div class="fi2" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="fq" onclick="faqT(this)"><span itemprop="name">Ankara'nın hangi ilçelerinden ulaşılabilir?</span><span class="fa2">▼</span></div>
-          <div class="fans" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Çankaya, Keçiören, Yenimahalle, Mamak, Etimesgut ve Ankara'nın tüm ilçelerinden öğrenci kabul ediyoruz. Adresimiz: Aziziye, Pak Sk. No:06690, 06450 Çankaya/Ankara. Her gün 09:00–22:00 arası açığız.</p></div>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- İLETİŞİM -->
-<section id="iletisim">
-  <div class="wrap">
-    <div class="cw">
-      <div class="ctl">
-        <div class="sh">
-          <div class="ey"><span class="chip" style="background:rgba(14,165,233,.13);color:var(--sky);border:1px solid rgba(14,165,233,.25)">Hemen Başlayın</span></div>
-          <h2 style="color:#fff">Deneme Dersi<br/><em>Alın</em></h2>
-          <p>Bize ulaşın, size en uygun programı birlikte belirleyelim.</p>
-        </div>
-        <div class="ctis">
-          <div class="cti"><span class="cti-i">📞</span><div class="cti-t"><strong>Telefon & WhatsApp</strong>0553 543 21 62</div></div>
-          <div class="cti"><span class="cti-i">✉️</span><div class="cti-t"><strong>E-posta</strong>morkayuzme@gmail.com</div></div>
-          <div class="cti"><span class="cti-i">📍</span><div class="cti-t"><strong>Adres</strong><a href="https://maps.google.com/?q=Aziziye,+Pak+Sk.+No:06690,+06450+Çankaya/Ankara" target="_blank" rel="noopener" style="color:var(--sky)">Aziziye, Pak Sk. No:06690, 06450 Çankaya/Ankara</a></div></div>
-          <div class="cti"><span class="cti-i">🕐</span><div class="cti-t"><strong>Çalışma Saatleri</strong>Her gün 09:00 – 22:00</div></div>
-        </div>
-
-      <div style="margin-top:1.5rem;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.08)">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3060.5!2d32.8597!3d39.9134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d34546247e0695%3A0x220f15bf3337c26!2sMorka%20Y%C3%BCzme!5e0!3m2!1str!2str!4v1"
-          width="100%" height="200" style="border:0;display:block;filter:invert(90%) hue-rotate(180deg)"
-          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          title="Morka Yüzme Kulübü Konum - Çankaya Ankara">
-        </iframe>
-      </div>
-      </div>
-      <div class="cf">
-        <div class="fr2">
-          <div class="fg"><label>Ad Soyad</label><input type="text" placeholder="Adınız Soyadınız" autocomplete="name"/></div>
-          <div class="fg"><label>Telefon</label><input type="tel" placeholder="05XX XXX XX XX" autocomplete="tel"/></div>
-        </div>
-        <div class="fr2">
-          <div class="fg"><label>Kimin için?</label><input type="text" placeholder="Örn: Kendim / 7 yaş oğlum"/></div>
-          <div class="fg"><label>Program</label>
-            <select>
-              <option value="">Seçiniz…</option>
-              <option>Çocuk Kursu (3-6 yaş)</option>
-              <option>Çocuk & Genç (7-17 yaş)</option>
-              <option>Yetişkin Kursu</option>
-              <option>Bireysel (1-1) Ders</option>
-              <option>Su Korkusu Programı</option>
-              <option>Sosyal Anksiyete Programı</option>
-              <option>İleri Seviye / Dalgıç</option>
-            </select>
-          </div>
-        </div>
-        <div class="fr2">
-          <div class="fg fg-full"><label>Mesajınız</label><textarea placeholder="Sormak istediğiniz varsa buraya yazabilirsiniz…"></textarea></div>
-        </div>
-        <button class="fbtn" onclick="gonder()">🎯 Deneme Dersi Talep Et</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <p>© 2025 Morka Yüzme Kulübü · Ankara'nın %100 Başarı Garantili Yüzme Kulübü</p>
-  <div class="ftl">
-    <a href="#programlar">Programlar</a>
-    <a href="#su-korkusu">Su Korkusu</a>
-    <a href="#yorumlar">Yorumlar</a>
-    <a href="#sss">S.S.S.</a>
-    <a href="#iletisim">İletişim</a>
-  </div>
-  <p><a href="https://morkayuzme.com">morkayuzme.com</a></p>
-</footer>
-
-<script>
-function faqT(el){
-  const item=el.closest('.fi2');
-  const open=item.classList.contains('open');
-  document.querySelectorAll('.fi2').forEach(i=>i.classList.remove('open'));
-  if(!open)item.classList.add('open');
+  document.getElementById('users-list').innerHTML = `
+    <table id="users-table">
+      <thead><tr><th>Kullanıcı</th><th>Rozet</th><th>Plan</th><th>Admin</th><th>Durum</th><th>Kayıt</th><th>İşlem</th></tr></thead>
+      <tbody>${rows || '<tr><td colspan="7"><div class="empty"><div class="empty-icon">👥</div><div class="empty-text">Kullanıcı yok</div></div></td></tr>'}</tbody>
+    </table>`;
 }
 
-const obs=new IntersectionObserver(es=>{
-  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}})
-},{threshold:.08});
-document.querySelectorAll('.rv,.rv-l,.rv-r').forEach(el=>obs.observe(el));
+window.togglePremium = async (uid, val) => {
+  const msg = val ? 'Bu kullanıcıya premium vermek istiyor musunuz?' : 'Premium üyeliği kaldırmak istiyor musunuz?';
+  confirm('Premium İşlemi', msg, async () => {
+    await updateDoc(doc(db, 'users', uid), {
+      isPremium: val,
+      premiumExpiresAt: val ? Timestamp.fromDate(new Date(Date.now() + 30*24*60*60*1000)) : null
+    });
+    toast(val ? 'Premium verildi!' : 'Premium kaldırıldı!');
+    loadUsers();
+  });
+};
 
-function gonder(){
-  const inp=document.querySelectorAll('#iletisim input');
-  const ad=inp[0].value,tel=inp[1].value;
-  if(!ad||!tel){alert('Lütfen ad soyad ve telefon numaranızı giriniz.');return}
-  alert('Teşekkürler '+ad+'! Morka Yüzme ekibinden en kısa sürede sizi arayacağız. 🌊');
-}
+window.toggleMute = async (uid, val) => {
+  confirm(val ? 'Kullanıcıyı Sustur' : 'Susturmayı Kaldır',
+    val ? '24 saat susturulacak.' : 'Kullanıcı tekrar mesaj gönderebilecek.',
+    async () => {
+      await updateDoc(doc(db, 'users', uid), {
+        isMuted: val,
+        mutedUntil: val ? Timestamp.fromDate(new Date(Date.now() + 24*60*60*1000)) : null
+      });
+      toast(val ? 'Kullanıcı susturuldu.' : 'Susturma kaldırıldı.');
+      loadUsers();
+    });
+};
 
-const secs=document.querySelectorAll('section[id]');
-const nls=document.querySelectorAll('.nl a');
-window.addEventListener('scroll',()=>{
-  let cur='';
-  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-80)cur=s.id});
-  nls.forEach(a=>{a.style.color=a.getAttribute('href')==='#'+cur?'var(--white)':''});
-},{ passive:true });
+// ── CHAT ──
+window.loadChatMessages = async () => {
+  const roomId = document.getElementById('chat-room-filter').value;
+  const snap = await getDocs(query(
+    collection(db, 'chatMessages'),
+    where('roomId', '==', roomId),
+    where('isDeleted', '==', false),
+    orderBy('createdAt', 'desc'),
+    limit(50)
+  ));
+
+  const msgs = snap.docs.map(d => {
+    const data = d.data();
+    const initials = (data.userDisplayName||'?')[0].toUpperCase();
+    return `<div class="chat-msg">
+      <div class="chat-avatar">${initials}</div>
+      <div class="chat-body">
+        <div class="chat-meta">
+          ${data.isAdmin ? '<span class="badge badge-yellow" style="font-size:10px">👑 Admin</span>' : ''}
+          ${data.isPremiumUser ? '<span class="badge badge-accent" style="font-size:10px">⭐</span>' : ''}
+          <span class="chat-user">${data.userDisplayName||'?'}</span>
+          <span class="chat-time">${fmtDate(data.createdAt)}</span>
+        </div>
+        <div class="chat-text">${data.text}</div>
+        <div class="chat-actions">
+          <button class="btn btn-danger btn-sm" onclick="deleteMessage('${d.id}')">🗑 Sil</button>
+          <button class="btn btn-ghost btn-sm" onclick="muteFromChat('${data.userId}')">🔇 Sustur</button>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+
+  document.getElementById('chat-list').innerHTML = msgs ||
+    '<div class="empty"><div class="empty-icon">💬</div><div class="empty-text">Bu odada mesaj yok</div></div>';
+};
+
+window.deleteMessage = async (id) => {
+  confirm('Mesajı Sil', 'Bu mesaj silinecek (soft delete).', async () => {
+    await updateDoc(doc(db, 'chatMessages', id), { isDeleted: true });
+    toast('Mesaj silindi.');
+    loadChatMessages();
+  });
+};
+
+window.muteFromChat = async (uid) => {
+  confirm('Kullanıcıyı Sustur', '24 saat susturulacak.', async () => {
+    await updateDoc(doc(db, 'users', uid), {
+      isMuted: true,
+      mutedUntil: Timestamp.fromDate(new Date(Date.now() + 24*60*60*1000))
+    });
+    toast('Kullanıcı susturuldu.');
+  });
+};
+
+// ── DELETE ──
+window.deleteDoc_ = (col, id, reloadFn) => {
+  confirm('Sil', 'Bu kayıt kalıcı olarak silinecek. Emin misiniz?', async () => {
+    await deleteDoc(doc(db, col, id));
+    toast('Silindi!');
+    window[reloadFn]();
+  });
+};
+
+// Enter ile login
+document.getElementById('login-password').addEventListener('keydown', e => {
+  if (e.key === 'Enter') window.doLogin();
+});
 </script>
-
-<!-- WhatsApp Floating Button -->
-<a href="https://wa.me/905535432162" target="_blank" rel="noopener" aria-label="WhatsApp ile iletişime geçin"
-   style="position:fixed;bottom:1.5rem;right:1.5rem;z-index:999;
-          width:58px;height:58px;border-radius:50%;
-          background:#25D366;
-          display:flex;align-items:center;justify-content:center;
-          box-shadow:0 6px 24px rgba(37,211,102,.45);
-          transition:transform .2s,box-shadow .2s;"
-   onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 10px 32px rgba(37,211,102,.6)'"
-   onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 6px 24px rgba(37,211,102,.45)'">
-  <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="white">
-    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-  </svg>
-</a>
 </body>
 </html>
